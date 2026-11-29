@@ -1,22 +1,22 @@
 {
- "updated": "2026-11-29T13:10:11+00:00",
+ "updated": "2026-11-29T21:26:11+00:00",
  "headlines": [
+  "Canada is spending billions on defence. But is it getting ready for war?",
+  "Israeli leadership rivals discuss differences but no more talks planned, reports say",
   "Millions of Canadians didn't turn their clocks back. How is that going?",
-  "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
-  "The European city 'on the edge of the free world' seals its gates to Russia",
   "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-  "Violence, abuse and assaults: Paramedic survey digs into the issues emergency workers face on the job",
-  "Spaniards vote in general election with PM Sanchez in tight race",
-  "Hot with younger investors, ETF industry nears $1T in net assets in Canada",
+  "Quebec Conservative leader celebrates Bill 21 ruling but calls it 'huge loss' for separatists",
   "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+  "Your house is like a rainforest",
+  "Switzerland votes to ease strict arms export rules",
+  "The European city 'on the edge of the free world' seals its gates to Russia",
+  "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+  "New Brunswick man completes 7 marathons in 7 days across 7 continents",
+  "Harry Styles fan injured after falling from balcony at concert",
+  "Legal wording once intimidated me. Now, it's becoming a language I can explain",
+  "The Beach Boys co-founder Mike Love dies aged 85",
   "'Cancer does change you': Princess of Wales shares a personal story of diagnosis and recovery in documentary",
-  "Google halts 'illegal construction' of Belgian AI data centre",
-  "Clean sweep for 'unity' candidates at UCP annual general meeting",
-  "Dozens killed in Myanmar military strikes on wedding venue and school",
-  "The Beach Boys' Mike Love dead at 85",
-  "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-  "U.S. says no rise in local water contamination after army blows up lead azide stockpile",
-  "Argentina's bid to stop Falklands oil drilling rejected"
+  "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks"
  ],
  "indices": [
   {
@@ -116,8 +116,8 @@
   }
  ],
  "heatmap": {
-  "updated": "2026-11-29T13:09:49+00:00",
-  "label": "Sun Nov 29, 2026 \u00b7 8:09 am ET",
+  "updated": "2026-11-29T21:25:48+00:00",
+  "label": "Sun Nov 29, 2026 \u00b7 4:25 pm ET",
   "sp": [
    {
     "s": "NVDA",
@@ -425,7 +425,7 @@
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": -2.2
+    "chg": -51.1
    },
    {
     "s": "RELIANCE",

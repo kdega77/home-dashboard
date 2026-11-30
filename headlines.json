@@ -1,22 +1,22 @@
 {
- "updated": "2026-11-30T02:54:37+00:00",
+ "updated": "2026-11-30T13:19:09+00:00",
  "headlines": [
-  "Quebec Conservative leader celebrates Bill 21 ruling but calls it 'huge loss' for separatists",
-  "What you need to know about Rodrigo Duterte\u2019s historic ICC trial",
-  "Toronto police, security units shut down event allegedly run by listed terrorist group: TPS",
-  "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-  "The European city 'on the edge of the free world' seals its gates to Russia",
-  "North Korean barbecue boom points to cash influx from war and cyber-crime",
-  "Millions of Canadians didn't turn their clocks back. How is that going?",
-  "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-  "Your house is like a rainforest",
+  "Toronto police, security units shut down event allegedly run by group on federal terrorist list",
+  "Pregnant inmate who took police vehicle recaptured in New Mexico",
+  "The CFIA refused to test her dying chicken flock for avian flu. Turns out, they had it",
   "Kim Jong Un to visit China, says state media",
-  "2nd borough mayor announces decision to leave Ensemble Montr\u00e9al over tax hike",
-  "Harry Styles fan injured after falling from balcony at concert",
-  "Spain's socialist PM concedes; conservatives, far-right poised to form coalition",
-  "Switzerland votes to ease strict arms export rules",
-  "'Cancer does change you': Princess of Wales shares a personal story of diagnosis and recovery in documentary",
-  "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war"
+  "Corrections officers 'losing the battle' against drones, contraband in Quebec prisons",
+  "Modi revives bill to dramatically redraw India's political map",
+  "Danielle Smith's team pushed 'unity' at UCP convention. Some see a rupture growing",
+  "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+  "Is Russia putting a nuclear weapon in space? That would be a direct violation of international law",
+  "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+  "Broken elevator in Sydney, N.S., building leaves these seniors feeling stranded",
+  "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+  "Former Philippines president Rodrigo Duterte pleads not guilty to crimes against humanity",
+  "Musetti leads Italy to fourth straight Davis Cup",
+  "The European city 'on the edge of the free world' seals its gates to Russia",
+  "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say"
  ],
  "indices": [
   {
@@ -86,12 +86,9 @@
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25607.2,
-   "chg": 12.56,
+   "price": 26150.55,
+   "chg": 13.44,
    "closes": [
-    22749.75,
-    22698.85,
-    22936.75,
     23053.1,
     23440.8,
     23810.85,
@@ -110,14 +107,15 @@
     25349.65,
     25819.25,
     25884.5,
-    25607.2
+    25607.2,
+    26150.55
    ],
-   "ytd": -2.06
+   "ytd": 0.02
   }
  ],
  "heatmap": {
-  "updated": "2026-11-30T02:54:11+00:00",
-  "label": "Sun Nov 29, 2026 \u00b7 9:54 pm ET",
+  "updated": "2026-11-30T13:18:42+00:00",
+  "label": "Mon Nov 30, 2026 \u00b7 8:18 am ET",
   "sp": [
    {
     "s": "NVDA",
@@ -365,181 +363,181 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": -0.55
+    "chg": 1.99
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": -1.09
+    "chg": 5.75
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": -1.12
+    "chg": 3.61
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": -1.95
+    "chg": 2.31
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": -1.98
+    "chg": 0.79
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": -1.63
+    "chg": 1.62
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": -2.57
+    "chg": 1.08
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": -2.68
+    "chg": 2.88
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": -3.03
+    "chg": 0.75
    },
    {
     "s": "WIPRO",
     "sec": "Technology",
     "cap": 35,
-    "chg": -2.26
+    "chg": 0.76
    },
    {
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": -51.1
+    "chg": 4.8
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": -0.97
+    "chg": 0.06
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": 0.64
+    "chg": -0.41
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": -1.65
+    "chg": 3.79
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": -0.75
+    "chg": 1.92
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": -0.64
+    "chg": 1.39
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": -1.78
+    "chg": 0.84
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": -0.57
+    "chg": 2.23
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -0.74
+    "chg": -0.05
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -1.25
+    "chg": 1.9
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": -0.82
+    "chg": 3.69
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": 0.24
+    "chg": 1.1
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": -0.16
+    "chg": 4.88
    },
    {
     "s": "POWER",
     "sec": "Utilities",
     "cap": 40,
-    "chg": 0.47
+    "chg": 4.31
    },
    {
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": 0.95
+    "chg": 0.85
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": -0.25
+    "chg": 0.52
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -0.41
+    "chg": 0.53
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": 0.32
+    "chg": 1.1
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": 1.72
+    "chg": -0.19
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": -2.16
+    "chg": 0.83
    }
   ],
   "tsx": [

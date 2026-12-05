@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-05T02:00:34+00:00",
+ "updated": "2026-12-05T11:05:29+00:00",
  "headlines": [
-  "U.S. high school student took credit online for coercing Canadian teen into suicide, court documents say",
-  "Five killed in explosion at Russian nuclear centre, officials say",
-  "Vancouver Island man who killed cyclist in hit-and-run gets life sentence with no parole for 13 years",
-  "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-  "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
+  "Canada woos state politicians with Disneyland diplomacy",
+  "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+  "Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
+  "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+  "Can you find romance with a chatbot? Maybe, but you'll still feel lonely offline, study suggests",
+  "US Ambassador to UN Mike Waltz named as new White House press secretary",
+  "How a former flight attendant posing as a pilot got free flights for years \u2014 and finally got caught",
+  "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+  "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
   "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-  "Trump signs order renaming California national forest after John Wayne",
-  "She spent millions on her ex-husband and his family - then they brutally killed her",
-  "Hack of Immigration Department's access card system compromises data of 18,000 workers",
-  "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-  "Canadian streamer Jacob Hillhouse detained by ICE after 'idiotic' L.A. floodwater stunt",
-  "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-  "The National | Ottawa threatens to fight back after cyberattack",
-  "Botswana Star diamond set for world tour before it is cut up and auctioned",
-  "Family of NHL prospect Matthew Mayich files claim notice seeking $44.5M US in Arizona school workout collapse",
-  "Cuba condemns plane dropping leaflets for 'violation' of its airspace"
+  "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
+  "Highway tunnel fire in China kills 26, state media reports",
+  "Vancouver Island man who killed cyclist in hit-and-run gets life sentence with no parole for 13 years",
+  "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+  "Eurovision Canada: Here's who voters chose to represent the country",
+  "'It's unfair': South Africans voted for change and some are not happy the ANC is back"
  ],
  "indices": [
   {
@@ -47,7 +47,7 @@
     34991.8,
     35408.1,
     35471.6,
-    35458.83
+    35458.8
    ],
    "ytd": 11.21
   },
@@ -106,14 +106,15 @@
     26150.55,
     25893.25,
     25670.0,
-    25648.5
+    25648.5,
+    25698.9
    ],
    "ytd": -1.71
   }
  ],
  "heatmap": {
-  "updated": "2026-12-05T02:00:11+00:00",
-  "label": "Fri Dec 4, 2026 \u00b7 9:00 pm ET",
+  "updated": "2026-12-05T11:05:07+00:00",
+  "label": "Sat Dec 5, 2026 \u00b7 6:05 am ET",
   "sp": [
    {
     "s": "NVDA",

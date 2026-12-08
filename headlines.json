@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-07T23:43:27+00:00",
+ "updated": "2026-12-08T10:42:34+00:00",
  "headlines": [
-  "Multiple SkyTrain stations evacuated as police respond to incident across Metro Vancouver",
-  "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-  "No charges in Ontario crash that killed 5 siblings in June",
-  "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-  "Quebec premier vows to defend province as Manitoba's Wab Kinew refuses to apologize for calling law 'racist'",
-  "Nvidia shares fall further as Huang's affair delays financial filing",
-  "NASA's Nancy Grace Roman Space Telescope reveals its first stunning images of our universe",
-  "Belgian murderer swaps clothes with daughter to escape prison",
+  "Liberals pull off an upset with big byelection wins in Conservative and Bloc ridings",
+  "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+  "As possible Bank of Canada hikes loom, mortgage brokers warn against chasing the lowest rate",
+  "Two years after Assad, optimism gives way to realism in Syria",
+  "Canada's Governor General says Gaza war crimes allegations 'very credible, very plausible'",
+  "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+  "Alberta, where pickup trucks dominate, set a record for EV sales in September",
+  "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
+  "First Nations youth to protest Bill C-39 as Assembly of First Nations chiefs gather in Ottawa",
+  "North Koreans told to use app to donate for warships",
   "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
-  "What we know about New York subway killing of chef Liang Jie Cai",
+  "Ethiopian athlete Frehiwot Gesese found dead at 20",
+  "No charges in Ontario crash that killed 5 siblings in June",
+  "Nasa publishes first images of the Universe from new space telescope",
   "Fact check: Did more than 29,000 Canadians die on a waiting list?",
-  "New stained-glass windows unveiled in Notre-Dame Cathedral",
-  "Oldest Sumatran orangutan in North America dies at Toronto Zoo",
-  "White House uses $300m in settlement funds for Trump's DC projects",
-  "'It just gives you goosebumps': Inside the PWHL's debut on Hockey Night in Canada",
-  "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope"
+  "Zimbabwe brings home remains of 12 ancestors from UK"
  ],
  "indices": [
   {
@@ -45,7 +45,7 @@
     35408.1,
     35471.6,
     35458.8,
-    35298.12
+    35298.1
    ],
    "ytd": 10.71
   },
@@ -81,8 +81,8 @@
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25921.2,
-   "chg": 3.56,
+   "price": 25935.35,
+   "chg": 3.62,
    "closes": [
     25044.65,
     25255.05,
@@ -101,14 +101,16 @@
     25893.25,
     25670.0,
     25648.5,
-    25698.9
+    25698.9,
+    25921.2,
+    25935.35
    ],
-   "ytd": -0.86
+   "ytd": -0.81
   }
  ],
  "heatmap": {
-  "updated": "2026-12-07T23:43:05+00:00",
-  "label": "Mon Dec 7, 2026 \u00b7 6:43 pm ET",
+  "updated": "2026-12-08T10:42:04+00:00",
+  "label": "Tue Dec 8, 2026 \u00b7 5:42 am ET",
   "sp": [
    {
     "s": "NVDA",
@@ -356,181 +358,181 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": 0.8
+    "chg": 0.22
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": -0.65
+    "chg": 0.87
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": 0.26
+    "chg": -0.6
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": -1.42
+    "chg": -0.69
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": 0.76
+    "chg": -1.86
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": 2.58
+    "chg": -0.68
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": 4.66
+    "chg": 0.09
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": 4.32
+    "chg": 0.57
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": 5.09
+    "chg": 2.84
    },
    {
     "s": "WIPRO",
     "sec": "Technology",
     "cap": 35,
-    "chg": 2.77
+    "chg": 0.73
    },
    {
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": 5.38
+    "chg": -0.48
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": -0.19
+    "chg": -0.89
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": 1.73
+    "chg": -0.43
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": 0.29
+    "chg": -1.03
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": 0.78
+    "chg": -0.89
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": 0.95
+    "chg": 1.14
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": 0.52
+    "chg": 0.25
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": 0.96
+    "chg": 0.24
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": 0.04
+    "chg": -1.8
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": 1.69
+    "chg": 1.96
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": 2.28
+    "chg": 0.26
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": 0.37
+    "chg": 1.91
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": 2.1
+    "chg": -1.9
    },
    {
     "s": "POWER",
     "sec": "Utilities",
     "cap": 40,
-    "chg": 1.43
+    "chg": -1.02
    },
    {
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": 2.04
+    "chg": 3.43
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": 1.22
+    "chg": -0.31
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -0.9
+    "chg": 1.83
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -0.99
+    "chg": -0.58
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": 0.08
+    "chg": -2.77
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": 0.12
+    "chg": 1.68
    }
   ],
   "tsx": [

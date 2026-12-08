@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-08T10:42:34+00:00",
+ "updated": "2026-12-08T22:17:30+00:00",
  "headlines": [
-  "Liberals pull off an upset with big byelection wins in Conservative and Bloc ridings",
-  "German far-right AfD close to power as eastern state MPs hold pivotal vote",
-  "As possible Bank of Canada hikes loom, mortgage brokers warn against chasing the lowest rate",
-  "Two years after Assad, optimism gives way to realism in Syria",
-  "Canada's Governor General says Gaza war crimes allegations 'very credible, very plausible'",
-  "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-  "Alberta, where pickup trucks dominate, set a record for EV sales in September",
-  "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
-  "First Nations youth to protest Bill C-39 as Assembly of First Nations chiefs gather in Ottawa",
-  "North Koreans told to use app to donate for warships",
-  "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
-  "Ethiopian athlete Frehiwot Gesese found dead at 20",
-  "No charges in Ontario crash that killed 5 siblings in June",
-  "Nasa publishes first images of the Universe from new space telescope",
-  "Fact check: Did more than 29,000 Canadians die on a waiting list?",
-  "Zimbabwe brings home remains of 12 ancestors from UK"
+  "Environment Canada forecasts a warmer-than-average winter across the country",
+  "World on borrowed time with AI safety, Microsoft warns",
+  "Progressives feel 'abandoned' by Liberals, former minister says after party loses his old seat",
+  "Far right takes power in German state for first time since World War Two",
+  "Mother of toddler killed in Richmond Hill, Ont., daycare crash says she will never forgive driver",
+  "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+  "United Conservative Party president quits in protest after Danielle Smith declares 'unity' at convention",
+  "Batman and Daredevil comic book author Frank Miller dies at 69",
+  "Staples Canada reveals fresh breach, warns customers to be wary of unexpected emails, texts",
+  "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+  "Princess Diana's 'revenge dress' to be sold at auction",
+  "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+  "'The United States will not stand idly by': A brief history of Canada-U.S. military relations",
+  "Alexandria Ocasio-Cortez to run for Senate in 2028",
+  "Mindy Kaling says she takes GLP-1s for weight loss \u2014 and people are mad about it",
+  "North Koreans told to use app to donate for warships"
  ],
  "indices": [
   {
    "sym": "TSX",
    "ccy": "CAD",
-   "price": 35298.12,
-   "chg": -1.37,
+   "price": 35425.11,
+   "chg": -1.02,
    "closes": [
     36446.3,
     36170.5,
@@ -45,15 +45,16 @@
     35408.1,
     35471.6,
     35458.8,
-    35298.1
+    35298.1,
+    35425.11
    ],
-   "ytd": 10.71
+   "ytd": 11.11
   },
   {
    "sym": "S&P 500",
    "ccy": "USD",
-   "price": 7222.54,
-   "chg": -2.09,
+   "price": 7257.08,
+   "chg": -1.62,
    "closes": [
     7549.94,
     7520.93,
@@ -74,9 +75,10 @@
     7401.26,
     7405.98,
     7297.07,
-    7222.54
+    7222.54,
+    7257.08
    ],
-   "ytd": 5.31
+   "ytd": 5.81
   },
   {
    "sym": "NIFTY",
@@ -102,255 +104,254 @@
     25670.0,
     25648.5,
     25698.9,
-    25921.2,
-    25935.35
+    25921.2
    ],
    "ytd": -0.81
   }
  ],
  "heatmap": {
-  "updated": "2026-12-08T10:42:04+00:00",
-  "label": "Tue Dec 8, 2026 \u00b7 5:42 am ET",
+  "updated": "2026-12-08T22:17:08+00:00",
+  "label": "Tue Dec 8, 2026 \u00b7 5:17 pm ET",
   "sp": [
    {
     "s": "NVDA",
     "sec": "Technology",
     "cap": 4500,
-    "chg": -5.72
+    "chg": -0.77
    },
    {
     "s": "MSFT",
     "sec": "Technology",
     "cap": 3900,
-    "chg": 1.9
+    "chg": 3.99
    },
    {
     "s": "AAPL",
     "sec": "Technology",
     "cap": 3800,
-    "chg": 1.04
+    "chg": 1.31
    },
    {
     "s": "AVGO",
     "sec": "Technology",
     "cap": 1000,
-    "chg": -2.19
+    "chg": 0.59
    },
    {
     "s": "PLTR",
     "sec": "Technology",
     "cap": 400,
-    "chg": -0.2
+    "chg": 3.86
    },
    {
     "s": "ORCL",
     "sec": "Technology",
     "cap": 900,
-    "chg": -2.79
+    "chg": 2.51
    },
    {
     "s": "CRM",
     "sec": "Technology",
     "cap": 300,
-    "chg": -0.01
+    "chg": 1.76
    },
    {
     "s": "AMD",
     "sec": "Technology",
     "cap": 350,
-    "chg": -4.98
+    "chg": -2.27
    },
    {
     "s": "MU",
     "sec": "Technology",
     "cap": 300,
-    "chg": -6.73
+    "chg": -1.91
    },
    {
     "s": "CSCO",
     "sec": "Technology",
     "cap": 300,
-    "chg": 1.08
+    "chg": 5.76
    },
    {
     "s": "IBM",
     "sec": "Technology",
     "cap": 250,
-    "chg": -0.93
+    "chg": 6.76
    },
    {
     "s": "ADBE",
     "sec": "Technology",
     "cap": 250,
-    "chg": -1.69
+    "chg": 2.64
    },
    {
     "s": "GOOGL",
     "sec": "Communication",
     "cap": 3400,
-    "chg": 0.9
+    "chg": -1.11
    },
    {
     "s": "META",
     "sec": "Communication",
     "cap": 1900,
-    "chg": 3.98
+    "chg": 1.54
    },
    {
     "s": "NFLX",
     "sec": "Communication",
     "cap": 500,
-    "chg": 1.72
+    "chg": 0.81
    },
    {
     "s": "AMZN",
     "sec": "Consumer Cyclical",
     "cap": 2600,
-    "chg": 0.29
+    "chg": 1.63
    },
    {
     "s": "TSLA",
     "sec": "Consumer Cyclical",
     "cap": 450,
-    "chg": -10.36
+    "chg": -0.93
    },
    {
     "s": "HD",
     "sec": "Consumer Cyclical",
     "cap": 350,
-    "chg": -1.29
+    "chg": -1.07
    },
    {
     "s": "JPM",
     "sec": "Financials",
     "cap": 850,
-    "chg": -0.97
+    "chg": -1.03
    },
    {
     "s": "V",
     "sec": "Financials",
     "cap": 650,
-    "chg": 0.6
+    "chg": 0.9
    },
    {
     "s": "MA",
     "sec": "Financials",
     "cap": 550,
-    "chg": 0.97
+    "chg": 0.43
    },
    {
     "s": "LLY",
     "sec": "Healthcare",
     "cap": 700,
-    "chg": 0.31
+    "chg": -0.31
    },
    {
     "s": "UNH",
     "sec": "Healthcare",
     "cap": 300,
-    "chg": -0.34
+    "chg": 0.83
    },
    {
     "s": "ABT",
     "sec": "Healthcare",
     "cap": 200,
-    "chg": 2.56
+    "chg": 1.13
    },
    {
     "s": "TMO",
     "sec": "Healthcare",
     "cap": 200,
-    "chg": 0.48
+    "chg": 0.68
    },
    {
     "s": "JNJ",
     "sec": "Healthcare",
     "cap": 350,
-    "chg": -0.14
+    "chg": -0.03
    },
    {
     "s": "MRK",
     "sec": "Healthcare",
     "cap": 250,
-    "chg": -1.04
+    "chg": 0.56
    },
    {
     "s": "ABBV",
     "sec": "Healthcare",
     "cap": 500,
-    "chg": -0.06
+    "chg": 0.53
    },
    {
     "s": "COST",
     "sec": "Consumer Defensive",
     "cap": 450,
-    "chg": -0.75
+    "chg": -0.99
    },
    {
     "s": "WMT",
     "sec": "Consumer Defensive",
     "cap": 800,
-    "chg": -0.82
+    "chg": 0.47
    },
    {
     "s": "PEP",
     "sec": "Consumer Defensive",
     "cap": 200,
-    "chg": -0.38
+    "chg": -0.4
    },
    {
     "s": "KO",
     "sec": "Consumer Defensive",
     "cap": 400,
-    "chg": 0.65
+    "chg": 0.74
    },
    {
     "s": "PG",
     "sec": "Consumer Defensive",
     "cap": 400,
-    "chg": 0.51
+    "chg": 0.18
    },
    {
     "s": "XOM",
     "sec": "Energy",
     "cap": 550,
-    "chg": -0.09
+    "chg": 0.36
    },
    {
     "s": "BRK.B",
     "sec": "Financials",
     "cap": 1000,
-    "chg": -0.97
+    "chg": 0.19
    },
    {
     "s": "QCOM",
     "sec": "Technology",
     "cap": 250,
-    "chg": -3.73
+    "chg": 0.49
    },
    {
     "s": "AMAT",
     "sec": "Technology",
     "cap": 200,
-    "chg": -2.97
+    "chg": 1.38
    },
    {
     "s": "LRCX",
     "sec": "Technology",
     "cap": 150,
-    "chg": -3.09
+    "chg": -0.76
    },
    {
     "s": "ISRG",
     "sec": "Healthcare",
     "cap": 180,
-    "chg": -0.55
+    "chg": 0.92
    },
    {
     "s": "SYK",
     "sec": "Healthcare",
     "cap": 120,
-    "chg": -0.77
+    "chg": -2.6
    }
   ],
   "nse": [
@@ -540,175 +541,175 @@
     "s": "RY",
     "sec": "Financials",
     "cap": 140,
-    "chg": -0.52
+    "chg": 0.71
    },
    {
     "s": "TD",
     "sec": "Financials",
     "cap": 110,
-    "chg": -0.64
+    "chg": 1.47
    },
    {
     "s": "BMO",
     "sec": "Financials",
     "cap": 95,
-    "chg": -0.64
+    "chg": 0.23
    },
    {
     "s": "BNS",
     "sec": "Financials",
     "cap": 85,
-    "chg": -0.81
+    "chg": 0.83
    },
    {
     "s": "CM",
     "sec": "Financials",
     "cap": 70,
-    "chg": -0.17
+    "chg": 0.88
    },
    {
     "s": "MFC",
     "sec": "Financials",
     "cap": 55,
-    "chg": -0.18
+    "chg": 1.29
    },
    {
     "s": "SLF",
     "sec": "Financials",
     "cap": 40,
-    "chg": 0.14
+    "chg": 0.7
    },
    {
     "s": "BAM",
     "sec": "Financials",
     "cap": 70,
-    "chg": -2.56
+    "chg": 2.29
    },
    {
     "s": "SHOP",
     "sec": "Technology",
     "cap": 110,
-    "chg": 3.99
+    "chg": 2.6
    },
    {
     "s": "CSU",
     "sec": "Technology",
     "cap": 75,
-    "chg": -3.06
+    "chg": 0.67
    },
    {
     "s": "TRI",
     "sec": "Technology",
     "cap": 85,
-    "chg": -0.15
+    "chg": 1.9
    },
    {
     "s": "ENB",
     "sec": "Energy",
     "cap": 110,
-    "chg": -0.27
+    "chg": 0.51
    },
    {
     "s": "CNQ",
     "sec": "Energy",
     "cap": 90,
-    "chg": 0.0
+    "chg": 0.55
    },
    {
     "s": "TRP",
     "sec": "Energy",
     "cap": 75,
-    "chg": -0.59
+    "chg": 0.46
    },
    {
     "s": "SU",
     "sec": "Energy",
     "cap": 65,
-    "chg": 0.24
+    "chg": 0.88
    },
    {
     "s": "CNR",
     "sec": "Industrials",
     "cap": 95,
-    "chg": -1.34
+    "chg": -1.56
    },
    {
     "s": "CP",
     "sec": "Industrials",
     "cap": 85,
-    "chg": -1.38
+    "chg": -2.49
    },
    {
     "s": "WCN",
     "sec": "Industrials",
     "cap": 45,
-    "chg": -0.03
+    "chg": 0.4
    },
    {
     "s": "ATD",
     "sec": "Industrials",
     "cap": 70,
-    "chg": -0.24
+    "chg": -0.99
    },
    {
     "s": "AEM",
     "sec": "Materials",
     "cap": 60,
-    "chg": -1.57
+    "chg": 0.09
    },
    {
     "s": "ABX",
     "sec": "Materials",
     "cap": 55,
-    "chg": -3.56
+    "chg": -1.56
    },
    {
     "s": "FTS",
     "sec": "Utilities",
     "cap": 45,
-    "chg": 0.24
+    "chg": -1.06
    },
    {
     "s": "QSR",
     "sec": "Consumer",
     "cap": 40,
-    "chg": -0.46
+    "chg": -1.01
    },
    {
     "s": "IFC",
     "sec": "Financials",
     "cap": 35,
-    "chg": 0.04
+    "chg": 0.96
    },
    {
     "s": "NA",
     "sec": "Financials",
     "cap": 35,
-    "chg": 1.35
+    "chg": 0.1
    },
    {
     "s": "POW",
     "sec": "Financials",
     "cap": 25,
-    "chg": 0.43
+    "chg": 0.72
    },
    {
     "s": "DOL",
     "sec": "Consumer",
     "cap": 30,
-    "chg": 0.22
+    "chg": -1.32
    },
    {
     "s": "L",
     "sec": "Consumer",
     "cap": 25,
-    "chg": 0.72
+    "chg": -1.52
    },
    {
     "s": "WSP",
     "sec": "Industrials",
     "cap": 20,
-    "chg": -1.98
+    "chg": 0.36
    }
   ]
  }

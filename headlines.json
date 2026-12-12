@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-11T21:51:36+00:00",
+ "updated": "2026-12-12T11:47:49+00:00",
  "headlines": [
-  "Rally crowd at Toronto's Rogers Centre awaits Modi's arrival as protesters, supporters face off outside",
-  "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-  "For Canadian taxpayers, the $477M Stellantis deal may be a 'tough pill to swallow'",
-  "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-  "In Zaporizhzhia, the front line is getting closer, and daily life is getting deadlier",
-  "Eritreans flee to the mountains as military call-up intensifies",
-  "Criminals used over $20K in Pok\u00e9mon, trading cards to hold drug trafficking money, police in Ontario say",
-  "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-  "Crown seeks 5 years in prison for convoy organizer Pat King",
-  "Children allowed to keep gold jewellery worth \u20ac28,000 found in German woods",
-  "Contractor on multibillion-dollar Vancouver project charged with health and safety violations",
-  "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-  "Netflix wins U.S. broadcast rights to the 2030, 2034 Men's World Cups: reports",
-  "India-Bangladesh water treaty set to expire with no deal in sight",
-  "Milwaukee police respond to reported shooting at Islamic Dawa Center",
-  "Canada has been quietly building its first ever foreign spy service, Carney says"
+  "Massive blast at Serbian explosives factory leaves at least 1 dead, hundreds injured and town evacuated",
+  "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+  "5 years after H5N1 bird flu hit Canada, scientists warn killer virus is here to stay",
+  "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+  "Reprint of Carney's book Value(s) is weaker on climate, softer on China",
+  "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+  "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
+  "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+  "I left poverty behind, but it never really left me",
+  "Gotye sues Doechii over sample from Somebody That I Used To Know",
+  "The risky financial stakes of snow delays for Quebec winter tourism",
+  "Napoleon sword sells for \u20ac3.16m but must remain permanently in France",
+  "A report claimed 29,000 Canadians died on waitlists last year. Here's why that's misleading",
+  "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+  "Trade deal between Canada and India taking 'final shape,' Modi tells Toronto rally",
+  "Senate passes funding bill to avert US government shutdown"
  ],
  "indices": [
   {
@@ -47,7 +47,7 @@
     35425.1,
     35679.2,
     34845.7,
-    34711.97
+    34712.0
    ],
    "ytd": 8.87
   },
@@ -107,14 +107,15 @@
     25921.2,
     25935.35,
     25963.35,
-    25719.45
+    25719.45,
+    25921.8
    ],
    "ytd": -0.86
   }
  ],
  "heatmap": {
-  "updated": "2026-12-11T21:51:13+00:00",
-  "label": "Fri Dec 11, 2026 \u00b7 4:51 pm ET",
+  "updated": "2026-12-12T11:47:26+00:00",
+  "label": "Sat Dec 12, 2026 \u00b7 6:47 am ET",
   "sp": [
    {
     "s": "NVDA",

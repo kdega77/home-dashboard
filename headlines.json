@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-16T02:35:41+00:00",
+ "updated": "2026-12-16T14:09:59+00:00",
  "headlines": [
-  "Canada's enemies are escalating AI cyberattacks, posing a national security threat, intelligence agency warns",
+  "AI agents can now dig up everything from your home address to your secret affair, researchers say",
+  "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+  "Canada's health-care system unprepared for major war, think-tank warns",
   "G20 exposes rifts between Trump and allies on Russia",
-  "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots",
-  "Russia and Ukraine begin largest prisoner exchange of the war",
-  "Carney joins Brazil and Mexico to take on Trump's trade aggression",
-  "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-  "Avengers: Doomsday is stupid. That's not the worst of it",
-  "AfD premier plans office to organise 'remigration' from eastern German state",
-  "What\u2019s next? After a 'tsunami' of explosions, Serbian village still feels vulnerable",
-  "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-  "RCMP charge 12 people with fraud and money laundering connected to pandemic-era subsidy program",
-  "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-  "Rogers customer takes telecom giant to court over cellphone protection plan",
-  "Israel and EU's top diplomats promise to repair strained relations",
-  "Charges refiled against actor Timothy Busfield accusing him of sexual contact with a child",
-  "Oklahoma town reels after police force quits following violent traffic stop"
+  "Canadian pharmacy execs charged for helping U.S. consumers access cheaper prescription drugs",
+  "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+  "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government",
+  "US immigration agent charged with murder over Alex Pretti shooting",
+  "G20 leaders put differences with Trump on full display at summit",
+  "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+  "'Pit bull' dinosaur's face revealed by new fossils",
+  "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+  "White House envoys Kushner, Witkoff land in Belarus to hail Russia-Ukraine prisoner swap",
+  "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+  "10 explosions in 15 minutes was bad enough. For those picking up the pieces in Bari\u0107, the future looks worse",
+  "Five dead after eating anthrax-infected hippo meat in Kenya"
  ],
  "indices": [
   {
@@ -83,8 +83,8 @@
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25900.6,
-   "chg": 3.01,
+   "price": 25666.7,
+   "chg": 1.49,
    "closes": [
     25291.1,
     25387.4,
@@ -105,14 +105,16 @@
     25963.35,
     25719.45,
     25921.8,
-    25931.5
+    25931.5,
+    25900.6,
+    25666.7
    ],
-   "ytd": -0.94
+   "ytd": -1.84
   }
  ],
  "heatmap": {
-  "updated": "2026-12-16T02:35:17+00:00",
-  "label": "Tue Dec 15, 2026 \u00b7 9:35 pm ET",
+  "updated": "2026-12-16T14:09:25+00:00",
+  "label": "Wed Dec 16, 2026 \u00b7 9:09 am ET",
   "sp": [
    {
     "s": "NVDA",
@@ -360,181 +362,181 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": -0.09
+    "chg": 0.55
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": -0.65
+    "chg": -2.05
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": -0.68
+    "chg": -4.06
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": -1.19
+    "chg": 0.15
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": -0.04
+    "chg": -1.52
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": -0.8
+    "chg": -1.42
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": 0.59
+    "chg": -2.58
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": -2.11
+    "chg": -3.12
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": 0.51
+    "chg": -4.37
    },
    {
     "s": "WIPRO",
     "sec": "Technology",
     "cap": 35,
-    "chg": -1.02
+    "chg": -2.84
    },
    {
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": 0.99
+    "chg": -1.39
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": -0.99
+    "chg": -2.44
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": -0.91
+    "chg": -1.6
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": 0.24
+    "chg": -0.02
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": -0.5
+    "chg": -0.13
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": -0.22
+    "chg": -0.23
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": -0.01
+    "chg": -0.39
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": 2.05
+    "chg": 0.68
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -0.86
+    "chg": -0.85
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -0.88
+    "chg": -1.02
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": 2.59
+    "chg": 2.04
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": -0.62
+    "chg": 1.41
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": 0.0
+    "chg": -0.13
    },
    {
     "s": "POWER",
     "sec": "Utilities",
     "cap": 40,
-    "chg": -1.77
+    "chg": 0.25
    },
    {
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": 0.32
+    "chg": -1.06
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": 0.12
+    "chg": 2.03
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -0.67
+    "chg": -1.07
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": 1.27
+    "chg": -1.53
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": 0.59
+    "chg": -0.87
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": 1.59
+    "chg": -0.35
    }
   ],
   "tsx": [

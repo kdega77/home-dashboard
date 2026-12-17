@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-16T22:18:24+00:00",
+ "updated": "2026-12-17T02:43:54+00:00",
  "headlines": [
-  "How much cash should you keep on hand in case of a major cyberattack? Here's what some suggest",
+  "Alberta government hit by cyberattack, personal data accessed: minister",
   "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-  "Research finds over 2,000 burials likely in Winnipeg's Lemay Forest; pedophile chaplain worked at orphanage",
+  "Carney fined $100 for delayed disclosure of friendship with Telesat CEO",
   "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-  "U.S. has 'internal work' to do before interim trade deal can be reached, minister says",
+  "Pet names and executors among information exposed in Willful data breach",
+  "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+  "B.C. premier does not rule out book bans as his government reviews learning material in schools",
   "US Supreme Court to review E Jean Carroll judgement against Trump",
-  "Why you shouldn\u2019t skip this step when changing your tires",
+  "The National | CSIS flags possible Iranian links to crimes in Canada",
   "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-  "No Victoria Cross for Canada's Afghan war heroes, review concludes",
-  "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-  "Jimmy Kimmel takes jabs at snoozing Donald Trump in latest roast",
+  "Research finds over 2,000 burials likely in Winnipeg's Lemay Forest; pedophile chaplain worked at orphanage",
+  "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+  "Trump administration ending deportation protection for Sudanese nationals in U.S.",
   "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-  "'Lake Ontario' is the 2026 Canadian Word of the Year after Trump tried to rename it",
-  "Florida couple charged after pet raccoon kills baby at nursery",
-  "Fact check: Fake photo of Liberal minister giving middle fingers",
-  "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti"
+  "Senate undergoes major shakeup with new centrist coalition friendly to Carney government",
+  "Florida couple charged after pet raccoon kills baby at nursery"
  ],
  "indices": [
   {
@@ -107,14 +107,15 @@
     25719.45,
     25921.8,
     25931.5,
-    25900.6
+    25900.6,
+    25666.7
    ],
    "ytd": -1.84
   }
  ],
  "heatmap": {
-  "updated": "2026-12-16T22:17:56+00:00",
-  "label": "Wed Dec 16, 2026 \u00b7 5:17 pm ET",
+  "updated": "2026-12-17T02:43:19+00:00",
+  "label": "Wed Dec 16, 2026 \u00b7 9:43 pm ET",
   "sp": [
    {
     "s": "NVDA",

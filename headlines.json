@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-18T00:22:31+00:00",
+ "updated": "2026-12-18T05:49:12+00:00",
  "headlines": [
+  "'Hurting the country': Republicans join Democrats to pressure Lutnick for answers on Nvidia, China",
+  "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
   "Health-care numbers, addresses, SINs: here\u2019s what hackers got in Alberta\u2019s cyberattack",
-  "New Epstein files bill becomes law after US Congress overrides Trump veto",
-  "Former B.C. premier David Eby stepping down as MLA after disastrous snap election",
-  "Sara Duterte ousted as Philippines vice-president and banned from politics",
-  "Back from G20, Carney jokes about how Trump's name was everywhere",
-  "Israel's new government condemned for advancing plans for 3,000 settler homes",
-  "Inside the numbers: What we learned from the PWHLPA's salary disclosure",
-  "Five countries first to receive cash from UN loss and damage climate fund",
-  "North Atlantic grey whale officially extinct in Canada after a century of no sightings",
+  "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+  "Former B.C. correctional officer pleads guilty to impersonating sister, accessing work database for own use",
   "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-  "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador",
+  "Blood Tribe accepts $842M settlement in land claim suit after nearly 50-year fight",
+  "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+  "Back from G20, Carney jokes about how Trump's name was everywhere",
+  "Five countries first to receive cash from UN loss and damage climate fund",
+  "Metal detectorist finds man's wedding ring \u2014 8 years later | The Moment",
   "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-  "N.W.T. community declares state of emergency over ongoing power outage",
-  "At least 13 killed by mudslide in Peruvian Andes",
-  "Medicine Hat-based drone company doubling in size with new defence partnership",
-  "Sicily to offer \u20ac500 a month to stop young people leaving"
+  "Island that disappeared then reappeared in northern B.C. now falling apart, says B.C. Hydro",
+  "Sara Duterte ousted as Philippines vice-president and banned from politics",
+  "Former B.C. premier David Eby stepping down as MLA after disastrous snap election",
+  "At least 13 killed by mudslide in Peruvian Andes"
  ],
  "indices": [
   {
@@ -47,7 +47,7 @@
     34394.0,
     34220.9,
     34241.1,
-    34530.09
+    34530.1
    ],
    "ytd": 8.3
   },
@@ -84,10 +84,9 @@
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25660.25,
-   "chg": 1.07,
+   "price": 25754.25,
+   "chg": 2.09,
    "closes": [
-    25387.4,
     25227.95,
     25514.3,
     25800.6,
@@ -107,14 +106,16 @@
     25921.8,
     25931.5,
     25900.6,
-    25666.7
+    25666.7,
+    25660.25,
+    25754.25
    ],
-   "ytd": -1.86
+   "ytd": -1.5
   }
  ],
  "heatmap": {
-  "updated": "2026-12-18T00:22:04+00:00",
-  "label": "Thu Dec 17, 2026 \u00b7 7:22 pm ET",
+  "updated": "2026-12-18T05:48:44+00:00",
+  "label": "Fri Dec 18, 2026 \u00b7 12:48 am ET",
   "sp": [
    {
     "s": "NVDA",
@@ -362,181 +363,181 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": -0.17
+    "chg": -0.32
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": 1.6
+    "chg": -0.34
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": 0.82
+    "chg": 1.29
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": 0.37
+    "chg": 0.79
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": -0.72
+    "chg": -0.01
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": -0.61
+    "chg": 0.88
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": -2.62
+    "chg": 0.44
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": -2.89
+    "chg": 1.07
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": -1.95
+    "chg": -0.23
    },
    {
     "s": "WIPRO",
     "sec": "Technology",
     "cap": 35,
-    "chg": -0.51
+    "chg": -0.43
    },
    {
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": -1.43
+    "chg": 1.41
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": 0.32
+    "chg": 0.97
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": 0.46
+    "chg": 0.92
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": 0.85
+    "chg": -0.33
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": 1.91
+    "chg": -0.43
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": -0.37
+    "chg": -0.42
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": -0.68
+    "chg": 0.1
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": 0.0
+    "chg": 1.28
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -0.92
+    "chg": -0.09
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": 0.5
+    "chg": -0.48
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": -0.45
+    "chg": 3.21
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": -0.09
+    "chg": 0.46
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": -0.19
+    "chg": 0.82
    },
    {
     "s": "POWER",
     "sec": "Utilities",
     "cap": 40,
-    "chg": 1.1
+    "chg": 0.52
    },
    {
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": -0.83
+    "chg": 0.08
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": -0.99
+    "chg": 1.12
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -0.93
+    "chg": -0.08
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": 2.08
+    "chg": -0.01
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": -0.05
+    "chg": -0.02
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": -0.88
+    "chg": 1.01
    }
   ],
   "tsx": [

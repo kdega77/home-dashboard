@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-19T01:08:03+00:00",
+ "updated": "2026-12-19T06:52:01+00:00",
  "headlines": [
-  "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
-  "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-  "MLS Cup final: Vancouver Whitecaps to host New England Revolution at B.C. Place",
-  "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-  "Federal government launches first national strategy for the elimination of tuberculosis",
-  "Ukraine strikes Russian bridge to Crimea, Russia says",
-  "TheraTears Lubricant Eye Drops being recalled over infection risk",
-  "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-  "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicol\u00e1s Maduro raid",
-  "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-  "'I just wanted to make a change,' says Montrealer after Supreme Court win on random police stops",
-  "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
   "'Very bad and getting worse': Why the legal saga keeps swirling around Andrew Mountbatten-Windsor",
-  "UN peacekeepers to phase out Lebanon withdrawal over next year",
-  "Acclaimed Montreal-born actress Genevi\u00e8ve Bujold dies at 84",
-  "Justin Timberlake tells documentary he was abused as a toddler"
+  "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+  "MLS Cup final: Vancouver Whitecaps are MLS champions after beating New England Revolution 1-0",
+  "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+  "Tim Hortons removes seating, washroom access over safety at Kamloops, B.C., location",
+  "Ukraine strikes Russian bridge to Crimea, Russia says",
+  "Major League Baseball to bar ballclubs from wearing Pride Night hats, uniforms",
+  "Release of new Epstein files face uncertain path even with new law, legal experts say",
+  "New U.S. beef label rule would make stores sell Canadian beef for less, packers warn",
+  "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+  "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+  "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+  "Federal government launches first national strategy for the elimination of tuberculosis",
+  "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+  "TheraTears Lubricant Eye Drops being recalled over infection risk",
+  "Japan approves major defence spending boost in response to 'strong sense of crisis'"
  ],
  "indices": [
   {
@@ -47,7 +47,7 @@
     34220.9,
     34241.1,
     34530.1,
-    34779.31
+    34779.3
    ],
    "ytd": 9.08
   },
@@ -107,14 +107,15 @@
     25931.5,
     25900.6,
     25666.7,
-    25660.25
+    25660.25,
+    25728.55
    ],
    "ytd": -1.6
   }
  ],
  "heatmap": {
-  "updated": "2026-12-19T01:07:39+00:00",
-  "label": "Fri Dec 18, 2026 \u00b7 8:07 pm ET",
+  "updated": "2026-12-19T06:51:39+00:00",
+  "label": "Sat Dec 19, 2026 \u00b7 1:51 am ET",
   "sp": [
    {
     "s": "NVDA",

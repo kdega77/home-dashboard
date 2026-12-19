@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:07:36+00:00",
+ "updated": "2026-12-19T23:59:02+00:00",
  "headlines": [
   "About 350,000 Albertans may be affected by cyberattack, province says",
   "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -7,15 +7,15 @@
   "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
   "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
   "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-  "Fat squirrels are getting noticed across Canada. What's behind their size?",
-  "Anglo American copper mine in Chile ordered to suspend operations after spill",
-  "A CBC News team visited southern Lebanon. We saw where Israel\u2019s military erased entire villages",
-  "US says thousands of Somali refugees could be deported",
   "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+  "Anglo American copper mine in Chile ordered to suspend operations after spill",
+  "Video shows moments before train crashes into semi trailer near Portage la Prairie, Man.",
+  "US says thousands of Somali refugees could be deported",
+  "For the sickest influenza patients, new research raises a grim question: Does Tamiflu do more harm than good?",
   "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
-  "Flight headed to Aklavik, N.W.T., to fix power after 2-day outage",
+  "A CBC News team visited southern Lebanon. We saw where Israel\u2019s military erased entire villages",
   "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-  "To brie or not to brie? With all the recent cheese recalls, that is the question",
+  "Another leading Google engineer resigns, warning AI is 'going too fast'",
   "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'"
  ],
  "indices": [
@@ -114,8 +114,8 @@
   }
  ],
  "heatmap": {
-  "updated": "2026-12-19T21:07:14+00:00",
-  "label": "Sat Dec 19, 2026 \u00b7 4:07 pm ET",
+  "updated": "2026-12-19T23:58:40+00:00",
+  "label": "Sat Dec 19, 2026 \u00b7 6:58 pm ET",
   "sp": [
    {
     "s": "NVDA",

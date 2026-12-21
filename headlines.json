@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-20T23:47:38+00:00",
+ "updated": "2026-12-21T05:06:41+00:00",
  "headlines": [
   "Feds, bank representatives assuring Canadians on money security after cyberattack warnings",
-  "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-  "Alberta teen killed in avalanche while snowmobiling with father near Golden, B.C.",
   "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+  "Alberta teen killed in avalanche while snowmobiling with father near Golden, B.C.",
+  "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
   "Local governments in Upstate New York sue Trump over Lake Ontario name change",
-  "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-  "Victoria Cross panel chair defends decision to not upgrade honours for Afghan war vets",
-  "Serbia seeks international help to investigate factory explosion",
-  "Canada-Brazil-Mexico partnership puts very different players on 1 team",
-  "Maldives says it has documents showing historic claim to Chagos Islands",
+  "Stanford student charged with rape is back in class - many on campus want to know why",
   "Second teen charged with murder of Toronto musician during home invasion: police",
-  "Jordan executes three men over deadly church shooting",
+  "US braces for storm that could bring Christmas travel disruption",
   "Air ambulance carrying 4 Canadians reported electrical problem before disappearing: TSB",
-  "Iran bans sale of GTA 6 over violence and nudity",
-  "Cross Country Checkup: What questions do you have about meal prep and food safety over the holidays?",
-  "Vance calls out hecklers as he's booed at conservative conference"
+  "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+  "Sask. man glows up home with 190K Christmas lights | The Moment",
+  "Thai police launch trafficking probe as 240 foreigners found on islands",
+  "Canada-Brazil-Mexico partnership puts very different players on 1 team",
+  "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+  "Victoria Cross panel chair defends decision to not upgrade honours for Afghan war vets",
+  "Drug-carrying drones leave India's Punjab gripped by fear and addiction"
  ],
  "indices": [
   {
@@ -84,12 +84,9 @@
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25728.55,
-   "chg": 1.98,
+   "price": 25595.35,
+   "chg": -0.8,
    "closes": [
-    25227.95,
-    25514.3,
-    25800.6,
     25349.65,
     25819.25,
     25884.5,
@@ -108,14 +105,15 @@
     25900.6,
     25666.7,
     25660.25,
-    25728.55
+    25728.55,
+    25595.35
    ],
-   "ytd": -1.6
+   "ytd": -2.11
   }
  ],
  "heatmap": {
-  "updated": "2026-12-20T23:47:00+00:00",
-  "label": "Sun Dec 20, 2026 \u00b7 6:47 pm ET",
+  "updated": "2026-12-21T05:06:19+00:00",
+  "label": "Mon Dec 21, 2026 \u00b7 12:06 am ET",
   "sp": [
    {
     "s": "NVDA",
@@ -363,181 +361,181 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": -0.12
+    "chg": -0.48
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": -1.4
+    "chg": -0.39
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": 2.7
+    "chg": -1.39
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": 0.38
+    "chg": 0.21
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": -1.7
+    "chg": -0.83
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": 1.44
+    "chg": -0.64
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": 1.8
+    "chg": -0.87
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": 0.34
+    "chg": 1.75
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": 0.88
+    "chg": -0.52
    },
    {
     "s": "WIPRO",
     "sec": "Technology",
     "cap": 35,
-    "chg": -0.48
+    "chg": 1.12
    },
    {
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": 3.15
+    "chg": -0.79
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": 0.16
+    "chg": -0.7
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": 0.7
+    "chg": -0.35
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": -1.75
+    "chg": 0.09
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": 0.2
+    "chg": -0.98
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": 0.49
+    "chg": -0.48
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": 0.51
+    "chg": -0.07
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": 0.81
+    "chg": -0.53
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -0.66
+    "chg": -4.72
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": 0.57
+    "chg": -2.34
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": 4.62
+    "chg": -0.29
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": 0.57
+    "chg": -0.98
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": 1.43
+    "chg": -1.41
    },
    {
     "s": "POWER",
     "sec": "Utilities",
     "cap": 40,
-    "chg": -0.24
+    "chg": -0.19
    },
    {
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": -0.68
+    "chg": 0.16
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": 1.24
+    "chg": -0.68
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -0.89
+    "chg": -0.35
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -0.78
+    "chg": 1.07
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": -0.9
+    "chg": 1.26
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": 0.66
+    "chg": 0.22
    }
   ],
   "tsx": [

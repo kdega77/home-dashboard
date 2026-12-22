@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-21T21:48:36+00:00",
+ "updated": "2026-12-22T03:13:15+00:00",
  "headlines": [
-  "'Never say never': Kinew says Manitoba might reconsider end to time change",
-  "Ukrainians in 'tormented city' see life upended by Russian strikes",
+  "Liberals' cyberattack messaging 'caused more panic and fear,' Poilievre says",
+  "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
   "Police respond to multiple collisions, flights cancelled as snow piles up in Calgary",
-  "China vows measures against US laws to restrict AI chip exports",
-  "13-year-old in custody after woman shot to death in west Edmonton",
+  "Ukrainians in 'tormented city' see life upended by Russian strikes",
+  "U.S. House approves legislation to tighten AI export controls",
   "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-  "Joanne Young calls for change after ex-husband sentenced to life in prison for drugging, raping her",
+  "13-year-old in custody after woman shot to death in west Edmonton",
+  "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+  "The National | Winter storms blast multiple provinces",
   "Two polar bears killed in Iceland after rare sighting in country",
-  "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay",
-  "Four Seasons singer Frankie Valli dies aged 92",
-  "Workers at 4 major Canadian airports protest privatization plans",
-  "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
   "No place for Liam: Teen with autism spending Christmas in hospital as family's options run out",
+  "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+  "Chiefs say B.C. private property owners in disputed land area should only be able to sell to Crown",
   "Greenland's PM says plan made in case he was seized by US",
-  "Man who killed 10 people in Buffalo supermarket because they were Black convicted of hate crimes",
-  "OpenAI shuts down AI model after it created virtual world for 'wedding'"
+  "Workers at 4 major Canadian airports protest privatization plans",
+  "Why Canada is asking citizens to keep cash on hand"
  ],
  "indices": [
   {
@@ -102,14 +102,15 @@
     25900.6,
     25666.7,
     25660.25,
-    25728.55
+    25728.55,
+    25562.55
    ],
    "ytd": -2.23
   }
  ],
  "heatmap": {
-  "updated": "2026-12-21T21:48:14+00:00",
-  "label": "Mon Dec 21, 2026 \u00b7 4:48 pm ET",
+  "updated": "2026-12-22T03:12:53+00:00",
+  "label": "Mon Dec 21, 2026 \u00b7 10:12 pm ET",
   "sp": [
    {
     "s": "NVDA",

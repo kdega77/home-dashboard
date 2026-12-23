@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-23T03:14:04+00:00",
+ "updated": "2026-12-23T10:44:49+00:00",
  "headlines": [
-  "Oscar-winning director and actor Clint Eastwood dead at 96",
+  "Pentagon bars Canada from 2 low-level military exercises, general says",
   "Trump confirms deal to sell historic property near White House to his library foundation",
-  "What's Yotpo, the company at the centre of a wide-reaching global data breach?",
-  "SpaceX makes historic double catch of Starship rocket",
-  "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-  "What we know about Ukraine's new ballistic missile",
-  "Canadian hockey players to wear generic jerseys at men's, women's world juniors",
-  "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-  "'Je me souviens' or 'Ma\u00eetres chez nous'? Quebec premier says licence plate slogan should change",
-  "Six members of Maradona's medical team guilty of contributing to his death",
-  "The National | Clint Eastwood dies at 96",
-  "China and EU criticise US move to restrict AI chip exports",
-  "After 25 years working at Home Depot, this 102-year-old has decided \u2014 finally \u2014 to retire",
-  "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+  "Fido admits 'fraudulent' account was opened in Ottawa woman's name",
+  "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+  "Movie mania was so back in 2026. That's good news for theatres",
+  "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+  "Russian forces attack Ukraine ahead of Christmas ceasefire, killing at least 12 people",
+  "Serbia's student movement finally agrees choice for PM two months after ousting Vu\u010di\u0107",
+  "Oscar-winning director and actor Clint Eastwood dead at 96",
+  "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+  "Get ready for the Christmas Eve supermoon, the closest and biggest of the year",
+  "Kenya declares itself free of Ebola after 42 days with no new cases",
+  "Historians question Stephen Harper book's treatment of Idle No More",
+  "India-Bangladesh tensions simmer as Hasina signals bid to return",
   "Quebec says municipal buildings cannot display menorahs",
-  "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda"
+  "UK renews calls for release of Jimmy Lai following reports of hospitalisation"
  ],
  "indices": [
   {
@@ -45,8 +45,7 @@
     34241.1,
     34530.1,
     34779.3,
-    34956.6,
-    34952.24
+    34956.6
    ],
    "ytd": 9.63
   },
@@ -75,16 +74,15 @@
     6974.08,
     7196.6,
     7301.33,
-    7349.16,
-    7318.07
+    7349.16
    ],
    "ytd": 6.7
   },
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25465.2,
-   "chg": -1.3,
+   "price": 25526.0,
+   "chg": 0.7,
    "closes": [
     25349.65,
     25819.25,
@@ -105,14 +103,15 @@
     25666.7,
     25660.25,
     25728.55,
-    25562.55
+    25562.55,
+    25526.0
    ],
-   "ytd": -2.61
+   "ytd": -2.37
   }
  ],
  "heatmap": {
-  "updated": "2026-12-23T03:13:37+00:00",
-  "label": "Tue Dec 22, 2026 \u00b7 10:13 pm ET",
+  "updated": "2026-12-23T10:44:27+00:00",
+  "label": "Wed Dec 23, 2026 \u00b7 5:44 am ET",
   "sp": [
    {
     "s": "NVDA",
@@ -360,181 +359,181 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": -0.43
+    "chg": 0.03
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": -0.27
+    "chg": 0.75
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": 0.3
+    "chg": 0.52
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": -1.48
+    "chg": -0.71
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": 0.18
+    "chg": 0.44
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": -1.59
+    "chg": 1.81
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": 0.77
+    "chg": -1.3
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": 0.28
+    "chg": -1.08
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": -0.59
+    "chg": -1.25
    },
    {
     "s": "WIPRO",
     "sec": "Technology",
     "cap": 35,
-    "chg": -0.13
+    "chg": -1.21
    },
    {
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": -0.18
+    "chg": -2.8
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": -0.04
+    "chg": 0.0
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": 0.08
+    "chg": 0.39
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": -1.33
+    "chg": 0.0
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": 0.3
+    "chg": 0.66
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": -1.05
+    "chg": 1.7
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": -0.1
+    "chg": -1.28
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": -0.72
+    "chg": 0.62
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": 0.11
+    "chg": -0.37
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": 0.46
+    "chg": 0.73
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": -0.46
+    "chg": 0.19
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": -0.81
+    "chg": -0.18
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": -0.36
+    "chg": 0.47
    },
    {
     "s": "POWER",
     "sec": "Utilities",
     "cap": 40,
-    "chg": 0.66
+    "chg": -0.09
    },
    {
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": 1.22
+    "chg": 0.94
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": 0.0
+    "chg": -1.21
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -2.55
+    "chg": 1.21
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -0.3
+    "chg": -0.67
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": -0.04
+    "chg": -0.48
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": -0.01
+    "chg": 0.5
    }
   ],
   "tsx": [

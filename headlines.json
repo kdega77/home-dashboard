@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-23T22:46:35+00:00",
+ "updated": "2026-12-24T03:06:48+00:00",
  "headlines": [
-  "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
+  "Rain, wind and snow set the stage for a messy Christmas",
   "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+  "Retired Winnipeg couple 'cried all night' after fraudsters drained savings account",
+  "US and China agree to extend trade truce by six months",
   "8 deaths in 1 day on northern Ontario highways prompt calls for urgent action",
-  "Severe weather sweeps across US on busiest travel day before Christmas",
+  "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
   "Flu, COVID-19 may be unwelcome guests at holiday gatherings. Will hospitals feel a Christmas crunch?",
+  "Severe weather sweeps across US on busiest travel day before Christmas",
+  "Canadian Blood Services says it's responding to cybersecurity incident as donor centres remain open",
+  "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+  "Menorahs barred from city halls in Quebec, but not all municipalities are complying",
   "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
   "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
   "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-  "4 youths accused of killing 16-year-old Calgary boy to go on trial for 1st-degree murder",
-  "Anthropic's internal AI agents could cheat safety controls, report says",
-  "What is Tibb\u2019s Eve, N.L.\u2019s unique Christmas holiday?",
-  "Serbia's student movement finally agrees choice for PM two months after ousting Vu\u010di\u0107",
-  "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices",
-  "Finland says unmanned object shot down after crossing eastern border with Russia",
-  "2026: The sports year in pictures",
-  "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
+  "Christmas ceasefire start time passes after day of deadly Russian bombing",
+  "Anthropic's internal AI agents could cheat safety controls, report says"
  ],
  "indices": [
   {
@@ -46,6 +46,7 @@
     34530.1,
     34779.3,
     34956.6,
+    34952.2,
     35274.84
    ],
    "ytd": 10.64
@@ -75,6 +76,7 @@
     7196.6,
     7301.33,
     7349.16,
+    7318.07,
     7378.44
    ],
    "ytd": 7.58
@@ -104,14 +106,16 @@
     25666.7,
     25660.25,
     25728.55,
-    25562.55
+    25562.55,
+    25465.2,
+    25526.0
    ],
    "ytd": -2.37
   }
  ],
  "heatmap": {
-  "updated": "2026-12-23T22:46:13+00:00",
-  "label": "Wed Dec 23, 2026 \u00b7 5:46 pm ET",
+  "updated": "2026-12-24T03:06:14+00:00",
+  "label": "Wed Dec 23, 2026 \u00b7 10:06 pm ET",
   "sp": [
    {
     "s": "NVDA",

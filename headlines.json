@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-25T02:57:48+00:00",
+ "updated": "2026-12-25T10:14:37+00:00",
  "headlines": [
-  "'Stronger together': Carney celebrates Canadian unity in Christmas message",
-  "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-  "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
+  "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
+  "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+  "Using drones to grab whale snot is a new frontier in animal ecology",
   "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-  "The federal government told Canadians to keep cash on hand. Now some are having trouble getting it",
-  "Christmas Eve storm bring flight chaos and flood warnings to US",
-  "Canada, U.K. and U.S. call for release of jailed activist Jimmy Lai after news of his hospitalization",
+  "Will driverless cars work in Toronto winters? Experts say it'll be a challenge",
+  "Christmas Eve storms bring flight chaos and flood warnings to US",
+  "'Stronger together': Carney celebrates Canadian unity in Christmas message",
   "At least 19 people killed in suicide bombing at Pakistan funeral",
-  "AI chatbots abandon sound medical advice when patients push back, study finds",
+  "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
   "Demand for cash jumps in Canada after cyber-attack warning",
-  "Rhinoclear nasal rinse product recalled for bacterial contamination",
+  "The federal government told Canadians to keep cash on hand. Now some are having trouble getting it",
   "Belgium's king uses Christmas message to call for end to political crisis",
-  "The National | Winter storms jeopardize holiday travel",
+  "Canada, U.K. and U.S. call for release of jailed activist Jimmy Lai after news of his hospitalization",
   "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-  "Federal labour board paves way for hearing on remote work for public servants",
-  "Sale of Meta smart glasses banned in Netherlands"
+  "AI chatbots abandon sound medical advice when patients push back, study finds",
+  "As Bangladesh's ousted leader says she'll return any minute, people fear violence"
  ],
  "indices": [
   {
@@ -47,7 +47,7 @@
     34956.6,
     34952.2,
     35274.8,
-    35460.25
+    35460.3
    ],
    "ytd": 11.22
   },
@@ -114,8 +114,8 @@
   }
  ],
  "heatmap": {
-  "updated": "2026-12-25T02:57:25+00:00",
-  "label": "Thu Dec 24, 2026 \u00b7 9:57 pm ET",
+  "updated": "2026-12-25T10:14:06+00:00",
+  "label": "Fri Dec 25, 2026 \u00b7 5:14 am ET",
   "sp": [
    {
     "s": "NVDA",

@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-24T22:42:14+00:00",
+ "updated": "2026-12-25T02:57:48+00:00",
  "headlines": [
-  "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
+  "'Stronger together': Carney celebrates Canadian unity in Christmas message",
   "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-  "The federal government told Canadians to keep cash on hand. Now some are having trouble getting it",
+  "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
   "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+  "The federal government told Canadians to keep cash on hand. Now some are having trouble getting it",
+  "Christmas Eve storm bring flight chaos and flood warnings to US",
   "Canada, U.K. and U.S. call for release of jailed activist Jimmy Lai after news of his hospitalization",
-  "Christmas Eve storms bring flight chaos and flood warnings to US",
-  "AI chatbots abandon sound medical advice when patients push back, study finds",
   "At least 19 people killed in suicide bombing at Pakistan funeral",
+  "AI chatbots abandon sound medical advice when patients push back, study finds",
+  "Demand for cash jumps in Canada after cyber-attack warning",
   "Rhinoclear nasal rinse product recalled for bacterial contamination",
-  "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-  "Federal labour board paves way for hearing on remote work for public servants",
   "Belgium's king uses Christmas message to call for end to political crisis",
-  "Controversy swirls around candidate for UN secretary general as organization appoints caretaker leader",
+  "The National | Winter storms jeopardize holiday travel",
   "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-  "Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation",
+  "Federal labour board paves way for hearing on remote work for public servants",
   "Sale of Meta smart glasses banned in Netherlands"
  ],
  "indices": [
@@ -107,14 +107,15 @@
     25728.55,
     25562.55,
     25465.2,
-    25526.0
+    25526.0,
+    25280.4
    ],
    "ytd": -3.31
   }
  ],
  "heatmap": {
-  "updated": "2026-12-24T22:41:51+00:00",
-  "label": "Thu Dec 24, 2026 \u00b7 5:41 pm ET",
+  "updated": "2026-12-25T02:57:25+00:00",
+  "label": "Thu Dec 24, 2026 \u00b7 9:57 pm ET",
   "sp": [
    {
     "s": "NVDA",

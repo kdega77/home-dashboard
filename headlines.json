@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-25T17:20:51+00:00",
+ "updated": "2026-12-25T22:07:37+00:00",
  "headlines": [
-  "Winter storms in U.S. jeopardize travel plans on Christmas Day",
-  "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+  "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+  "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
   "King Charles reflects on state of humanity amid rapid technological change, in holiday message",
-  "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-  "The secret AI language that has safety experts raising the alarm",
   "China warns of global economic chaos over US chip law",
-  "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
-  "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-  "Russia, Ukraine swap accusations over Christmas ceasefire",
+  "The secret AI language that has safety experts raising the alarm",
+  "US storms leave thousands without power and travel disrupted on Christmas Day",
+  "Winter storms in U.S. disrupt Christmas Day travel, with flight delays and road hazards",
   "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-  "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
+  "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
+  "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+  "Russia, Ukraine swap accusations over Christmas ceasefire",
   "Demand for cash jumps in Canada after cyber-attack warning",
-  "\u2018A very old Christmas tree\u2019: Nova Scotian finds pine cones potentially from Cretaceous era",
+  "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
   "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-  "Using drones to grab whale snot is a new frontier in animal ecology",
-  "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg"
+  "The Debut is totally going to win an Oscar",
+  "DR Congo floods kill at least 115 in Kinshasa"
  ],
  "indices": [
   {
@@ -114,8 +114,8 @@
   }
  ],
  "heatmap": {
-  "updated": "2026-12-25T17:20:27+00:00",
-  "label": "Fri Dec 25, 2026 \u00b7 12:20 pm ET",
+  "updated": "2026-12-25T22:07:14+00:00",
+  "label": "Fri Dec 25, 2026 \u00b7 5:07 pm ET",
   "sp": [
    {
     "s": "NVDA",

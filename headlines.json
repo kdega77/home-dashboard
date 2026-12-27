@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-26T23:56:23+00:00",
+ "updated": "2026-12-27T05:28:42+00:00",
  "headlines": [
-  "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
-  "Hezbollah's top military commander targeted in air strike, Israel says",
-  "Leslie's OT winner lifts Charge past Victoire for 3-2 victory",
-  "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-  "Crowd crush kills at least 20 in northern Nigeria, governor says",
-  "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-  "Why Nova Scotia said no to joining the American Revolution 250 years ago",
-  "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
   "Rogers warns customer data may have been accessed in cybersecurity incident",
-  "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-  "Iraq puts nationwide security forces on highest alert after militia threat",
+  "Hezbollah's top military commander killed in Israeli air strike",
+  "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
+  "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+  "Canada cruises past Switzerland in world junior opener",
+  "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+  "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
+  "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+  "Nelson Skalbania, Vancouver businessman who signed Gretzky to 1st pro contract, dies at 88",
+  "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+  "Why Nova Scotia said no to joining the American Revolution 250 years ago",
   "Beirut suspends all flights as protests block roads again after Christmas pause",
   "Ex Trump aide's speech drew cheers \u2014 and praise from a white supremacist. Could he be a dark horse in 2028?",
-  "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-  "Warm spell could sour Nova Scotia's maple syrup season",
-  "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
+  "People killed in crush at Cameroon stadium before Tiakola concert",
+  "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
+  "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return"
  ],
  "indices": [
   {
@@ -114,8 +114,8 @@
   }
  ],
  "heatmap": {
-  "updated": "2026-12-26T23:56:00+00:00",
-  "label": "Sat Dec 26, 2026 \u00b7 6:56 pm ET",
+  "updated": "2026-12-27T05:28:20+00:00",
+  "label": "Sun Dec 27, 2026 \u00b7 12:28 am ET",
   "sp": [
    {
     "s": "NVDA",

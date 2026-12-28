@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-28T10:14:41+00:00",
+ "updated": "2026-12-28T21:03:20+00:00",
  "headlines": [
-  "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs \u2014 just like Canadians",
+  "U.S. strikes on Cuba draw international condemnation as Trump threatens further action",
+  "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+  "Canadian tourist found dead, 3 Canadians arrested in Mexico",
   "Trump says he will not sign bill that puts tight limits on AI chip exports",
-  "Why Canada was 'that girl' in 2026",
+  "1 pedestrian dead, child and driver seriously hurt in Montreal after car veers into park",
   "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-  "Here's how a Toronto breast milk bank is using AI to improve babies' nutrition",
+  "She used to do manicures. Now she's building Canada's nuclear future",
   "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-  "Can AI shorten ER wait times? How hospitals are integrating AI while trying to protect privacy",
+  "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
   "Serbia's student-led movement declares victory in presidential election",
-  "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
+  "Canadian musician Donnie Walsh, Downchild co-founder who inspired the Blues Brothers, dies at 79",
   "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-  "Trump says chips export control bill can become law, but he won't sign it",
+  "Canada's new warships face the design dilemma Ottawa sought to avoid",
   "Funeral held for Hezbollah commander killed in Israeli strike",
-  "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-  "Japan executes man who stabbed 19 people in a care home",
-  "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
-  "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says"
+  "Why Canada was 'that girl' in 2026",
+  "Japan executes man who stabbed 19 people in a care home"
  ],
  "indices": [
   {
@@ -54,11 +54,9 @@
   {
    "sym": "S&P 500",
    "ccy": "USD",
-   "price": 7430.93,
-   "chg": 3.19,
+   "price": 7418.95,
+   "chg": 1.66,
    "closes": [
-    7182.78,
-    7297.49,
     7344.73,
     7404.2,
     7401.26,
@@ -77,9 +75,10 @@
     7349.16,
     7318.07,
     7378.44,
-    7430.93
+    7430.93,
+    7418.95
    ],
-   "ytd": 8.35
+   "ytd": 8.17
   },
   {
    "sym": "NIFTY",
@@ -105,255 +104,254 @@
     25562.55,
     25465.2,
     25526.0,
-    25280.4,
-    25390.65
+    25280.4
    ],
    "ytd": -2.89
   }
  ],
  "heatmap": {
-  "updated": "2026-12-28T10:14:17+00:00",
-  "label": "Mon Dec 28, 2026 \u00b7 5:14 am ET",
+  "updated": "2026-12-28T21:02:53+00:00",
+  "label": "Mon Dec 28, 2026 \u00b7 4:02 pm ET",
   "sp": [
    {
     "s": "NVDA",
     "sec": "Technology",
     "cap": 4500,
-    "chg": 0.72
+    "chg": 0.01
    },
    {
     "s": "MSFT",
     "sec": "Technology",
     "cap": 3900,
-    "chg": 1.4
+    "chg": -0.62
    },
    {
     "s": "AAPL",
     "sec": "Technology",
     "cap": 3800,
-    "chg": 0.95
+    "chg": -0.55
    },
    {
     "s": "AVGO",
     "sec": "Technology",
     "cap": 1000,
-    "chg": -0.32
+    "chg": 1.44
    },
    {
     "s": "PLTR",
     "sec": "Technology",
     "cap": 400,
-    "chg": 0.16
+    "chg": -0.64
    },
    {
     "s": "ORCL",
     "sec": "Technology",
     "cap": 900,
-    "chg": 1.88
+    "chg": -1.96
    },
    {
     "s": "CRM",
     "sec": "Technology",
     "cap": 300,
-    "chg": 1.87
+    "chg": -0.41
    },
    {
     "s": "AMD",
     "sec": "Technology",
     "cap": 350,
-    "chg": -1.34
+    "chg": 0.63
    },
    {
     "s": "MU",
     "sec": "Technology",
     "cap": 300,
-    "chg": -1.41
+    "chg": -1.81
    },
    {
     "s": "CSCO",
     "sec": "Technology",
     "cap": 300,
-    "chg": 1.63
+    "chg": -0.77
    },
    {
     "s": "IBM",
     "sec": "Technology",
     "cap": 250,
-    "chg": 1.59
+    "chg": -0.95
    },
    {
     "s": "ADBE",
     "sec": "Technology",
     "cap": 250,
-    "chg": 2.07
+    "chg": -0.98
    },
    {
     "s": "GOOGL",
     "sec": "Communication",
     "cap": 3400,
-    "chg": 1.21
+    "chg": -0.94
    },
    {
     "s": "META",
     "sec": "Communication",
     "cap": 1900,
-    "chg": 0.91
+    "chg": -1.06
    },
    {
     "s": "NFLX",
     "sec": "Communication",
     "cap": 500,
-    "chg": 1.3
+    "chg": -1.51
    },
    {
     "s": "AMZN",
     "sec": "Consumer Cyclical",
     "cap": 2600,
-    "chg": 0.35
+    "chg": -0.06
    },
    {
     "s": "TSLA",
     "sec": "Consumer Cyclical",
     "cap": 450,
-    "chg": -0.13
+    "chg": -1.95
    },
    {
     "s": "HD",
     "sec": "Consumer Cyclical",
     "cap": 350,
-    "chg": 0.3
+    "chg": -0.25
    },
    {
     "s": "JPM",
     "sec": "Financials",
     "cap": 850,
-    "chg": 0.81
+    "chg": -0.01
    },
    {
     "s": "V",
     "sec": "Financials",
     "cap": 650,
-    "chg": 1.51
+    "chg": -0.1
    },
    {
     "s": "MA",
     "sec": "Financials",
     "cap": 550,
-    "chg": 1.8
+    "chg": -0.55
    },
    {
     "s": "LLY",
     "sec": "Healthcare",
     "cap": 700,
-    "chg": 1.55
+    "chg": -0.27
    },
    {
     "s": "UNH",
     "sec": "Healthcare",
     "cap": 300,
-    "chg": 1.17
+    "chg": 1.41
    },
    {
     "s": "ABT",
     "sec": "Healthcare",
     "cap": 200,
-    "chg": 1.18
+    "chg": -0.45
    },
    {
     "s": "TMO",
     "sec": "Healthcare",
     "cap": 200,
-    "chg": 1.18
+    "chg": -0.14
    },
    {
     "s": "JNJ",
     "sec": "Healthcare",
     "cap": 350,
-    "chg": 0.62
+    "chg": 0.54
    },
    {
     "s": "MRK",
     "sec": "Healthcare",
     "cap": 250,
-    "chg": 0.71
+    "chg": -0.42
    },
    {
     "s": "ABBV",
     "sec": "Healthcare",
     "cap": 500,
-    "chg": 0.65
+    "chg": 0.19
    },
    {
     "s": "COST",
     "sec": "Consumer Defensive",
     "cap": 450,
-    "chg": 0.5
+    "chg": 0.12
    },
    {
     "s": "WMT",
     "sec": "Consumer Defensive",
     "cap": 800,
-    "chg": 1.1
+    "chg": -0.3
    },
    {
     "s": "PEP",
     "sec": "Consumer Defensive",
     "cap": 200,
-    "chg": 1.6
+    "chg": -0.42
    },
    {
     "s": "KO",
     "sec": "Consumer Defensive",
     "cap": 400,
-    "chg": 0.51
+    "chg": 0.84
    },
    {
     "s": "PG",
     "sec": "Consumer Defensive",
     "cap": 400,
-    "chg": 0.78
+    "chg": -0.65
    },
    {
     "s": "XOM",
     "sec": "Energy",
     "cap": 550,
-    "chg": 0.62
+    "chg": 0.77
    },
    {
     "s": "BRK.B",
     "sec": "Financials",
     "cap": 1000,
-    "chg": 0.41
+    "chg": 0.23
    },
    {
     "s": "QCOM",
     "sec": "Technology",
     "cap": 250,
-    "chg": 0.41
+    "chg": -0.27
    },
    {
     "s": "AMAT",
     "sec": "Technology",
     "cap": 200,
-    "chg": -1.52
+    "chg": 2.17
    },
    {
     "s": "LRCX",
     "sec": "Technology",
     "cap": 150,
-    "chg": -1.23
+    "chg": 3.84
    },
    {
     "s": "ISRG",
     "sec": "Healthcare",
     "cap": 180,
-    "chg": 0.52
+    "chg": -0.43
    },
    {
     "s": "SYK",
     "sec": "Healthcare",
     "cap": 120,
-    "chg": 1.2
+    "chg": 0.08
    }
   ],
   "nse": [

@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-28T02:19:28+00:00",
+ "updated": "2026-12-28T10:14:41+00:00",
  "headlines": [
+  "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs \u2014 just like Canadians",
+  "Trump says he will not sign bill that puts tight limits on AI chip exports",
+  "Why Canada was 'that girl' in 2026",
+  "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+  "Here's how a Toronto breast milk bank is using AI to improve babies' nutrition",
+  "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
   "Can AI shorten ER wait times? How hospitals are integrating AI while trying to protect privacy",
-  "Funeral held for Hezbollah commander killed in Israeli strike",
-  "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
   "Serbia's student-led movement declares victory in presidential election",
+  "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
+  "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
   "Trump says chips export control bill can become law, but he won't sign it",
-  "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-  "The National | Rogers confirms cybersecurity breach",
-  "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+  "Funeral held for Hezbollah commander killed in Israeli strike",
   "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-  "Record Himalayan snow and rain raises threat of avalanches and landslides",
+  "Japan executes man who stabbed 19 people in a care home",
   "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
-  "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-  "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
-  "Historic Paris BHV department store closes after 170 years",
-  "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
-  "Scores injured as pro-Netanyahu protesters clash with Israeli police"
+  "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says"
  ],
  "indices": [
   {
@@ -84,12 +84,9 @@
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25280.4,
-   "chg": -0.27,
+   "price": 25390.65,
+   "chg": -0.85,
    "closes": [
-    25819.25,
-    25884.5,
-    25607.2,
     26150.55,
     25893.25,
     25670.0,
@@ -108,14 +105,15 @@
     25562.55,
     25465.2,
     25526.0,
-    25280.4
+    25280.4,
+    25390.65
    ],
-   "ytd": -3.31
+   "ytd": -2.89
   }
  ],
  "heatmap": {
-  "updated": "2026-12-28T02:18:58+00:00",
-  "label": "Sun Dec 27, 2026 \u00b7 9:18 pm ET",
+  "updated": "2026-12-28T10:14:17+00:00",
+  "label": "Mon Dec 28, 2026 \u00b7 5:14 am ET",
   "sp": [
    {
     "s": "NVDA",
@@ -363,181 +361,181 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": -0.6
+    "chg": -0.26
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": -0.13
+    "chg": 0.98
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": 0.02
+    "chg": 0.9
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": -0.12
+    "chg": 1.32
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": -0.56
+    "chg": 0.05
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": -1.1
+    "chg": 1.37
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": -1.0
+    "chg": 0.71
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": -2.03
+    "chg": 0.9
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": -2.18
+    "chg": 1.15
    },
    {
     "s": "WIPRO",
     "sec": "Technology",
     "cap": 35,
-    "chg": -2.64
+    "chg": 0.61
    },
    {
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": -3.61
+    "chg": 1.52
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": -0.5
+    "chg": 0.13
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": -0.62
+    "chg": 0.21
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": -2.51
+    "chg": 0.33
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": -2.44
+    "chg": 0.24
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": -2.92
+    "chg": 1.13
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": -1.63
+    "chg": -0.61
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": -1.53
+    "chg": 0.0
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": 1.19
+    "chg": -1.02
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -1.11
+    "chg": 0.22
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": -1.09
+    "chg": 0.87
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": -0.57
+    "chg": 0.09
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": -1.0
+    "chg": 0.89
    },
    {
     "s": "POWER",
     "sec": "Utilities",
     "cap": 40,
-    "chg": -0.15
+    "chg": 0.71
    },
    {
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": -1.42
+    "chg": 0.33
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": -0.97
+    "chg": 0.93
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -1.79
+    "chg": 0.32
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": 0.23
+    "chg": 0.0
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": -2.72
+    "chg": 0.34
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": -0.82
+    "chg": 1.25
    }
   ],
   "tsx": [

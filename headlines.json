@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-28T21:03:20+00:00",
+ "updated": "2026-12-29T03:56:37+00:00",
  "headlines": [
-  "U.S. strikes on Cuba draw international condemnation as Trump threatens further action",
-  "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-  "Canadian tourist found dead, 3 Canadians arrested in Mexico",
+  "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
+  "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+  "3 dead, including father, 1-year-old daughter, after car veers into park in Montreal",
   "Trump says he will not sign bill that puts tight limits on AI chip exports",
-  "1 pedestrian dead, child and driver seriously hurt in Montreal after car veers into park",
+  "Canadian tourist found dead, 3 Canadians arrested in Mexico",
   "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-  "She used to do manicures. Now she's building Canada's nuclear future",
+  "Schultz scores hat trick as Canada wins 8-1 over Latvia at world junior hockey championship",
   "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-  "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+  "U.S. strikes on Cuba bring duelling demonstrations in Ottawa",
   "Serbia's student-led movement declares victory in presidential election",
-  "Canadian musician Donnie Walsh, Downchild co-founder who inspired the Blues Brothers, dies at 79",
+  "Parrot lost on Christmas returned safely by Good Samaritan",
   "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-  "Canada's new warships face the design dilemma Ottawa sought to avoid",
+  "Crews working to recover 29-metre yacht off Nova Scotia's South Shore",
   "Funeral held for Hezbollah commander killed in Israeli strike",
-  "Why Canada was 'that girl' in 2026",
-  "Japan executes man who stabbed 19 people in a care home"
+  "She used to do manicures. Now she's building Canada's nuclear future",
+  "Japan executes man who stabbed 19 people to death in a care home"
  ],
  "indices": [
   {
@@ -54,7 +54,7 @@
   {
    "sym": "S&P 500",
    "ccy": "USD",
-   "price": 7418.95,
+   "price": 7418.97,
    "chg": 1.66,
    "closes": [
     7344.73,
@@ -76,15 +76,15 @@
     7318.07,
     7378.44,
     7430.93,
-    7418.95
+    7418.97
    ],
    "ytd": 8.17
   },
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25390.65,
-   "chg": -0.85,
+   "price": 25302.4,
+   "chg": -1.19,
    "closes": [
     26150.55,
     25893.25,
@@ -104,14 +104,16 @@
     25562.55,
     25465.2,
     25526.0,
-    25280.4
+    25280.4,
+    25390.65,
+    25302.4
    ],
-   "ytd": -2.89
+   "ytd": -3.23
   }
  ],
  "heatmap": {
-  "updated": "2026-12-28T21:02:53+00:00",
-  "label": "Mon Dec 28, 2026 \u00b7 4:02 pm ET",
+  "updated": "2026-12-29T03:56:14+00:00",
+  "label": "Mon Dec 28, 2026 \u00b7 10:56 pm ET",
   "sp": [
    {
     "s": "NVDA",
@@ -147,7 +149,7 @@
     "s": "ORCL",
     "sec": "Technology",
     "cap": 900,
-    "chg": -1.96
+    "chg": -1.94
    },
    {
     "s": "CRM",
@@ -177,7 +179,7 @@
     "s": "IBM",
     "sec": "Technology",
     "cap": 250,
-    "chg": -0.95
+    "chg": -0.96
    },
    {
     "s": "ADBE",
@@ -219,43 +221,43 @@
     "s": "HD",
     "sec": "Consumer Cyclical",
     "cap": 350,
-    "chg": -0.25
+    "chg": -0.26
    },
    {
     "s": "JPM",
     "sec": "Financials",
     "cap": 850,
-    "chg": -0.01
+    "chg": -0.03
    },
    {
     "s": "V",
     "sec": "Financials",
     "cap": 650,
-    "chg": -0.1
+    "chg": -0.07
    },
    {
     "s": "MA",
     "sec": "Financials",
     "cap": 550,
-    "chg": -0.55
+    "chg": -0.51
    },
    {
     "s": "LLY",
     "sec": "Healthcare",
     "cap": 700,
-    "chg": -0.27
+    "chg": -0.26
    },
    {
     "s": "UNH",
     "sec": "Healthcare",
     "cap": 300,
-    "chg": 1.41
+    "chg": 1.39
    },
    {
     "s": "ABT",
     "sec": "Healthcare",
     "cap": 200,
-    "chg": -0.45
+    "chg": -0.47
    },
    {
     "s": "TMO",
@@ -267,19 +269,19 @@
     "s": "JNJ",
     "sec": "Healthcare",
     "cap": 350,
-    "chg": 0.54
+    "chg": 0.53
    },
    {
     "s": "MRK",
     "sec": "Healthcare",
     "cap": 250,
-    "chg": -0.42
+    "chg": -0.46
    },
    {
     "s": "ABBV",
     "sec": "Healthcare",
     "cap": 500,
-    "chg": 0.19
+    "chg": 0.2
    },
    {
     "s": "COST",
@@ -351,7 +353,7 @@
     "s": "SYK",
     "sec": "Healthcare",
     "cap": 120,
-    "chg": 0.08
+    "chg": 0.09
    }
   ],
   "nse": [
@@ -359,181 +361,181 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": -0.26
+    "chg": -0.11
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": 0.98
+    "chg": 0.38
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": 0.9
+    "chg": -0.61
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": 1.32
+    "chg": -0.37
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": 0.05
+    "chg": 0.44
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": 1.37
+    "chg": -0.56
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": 0.71
+    "chg": -0.68
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": 0.9
+    "chg": -1.03
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": 1.15
+    "chg": -0.83
    },
    {
     "s": "WIPRO",
     "sec": "Technology",
     "cap": 35,
-    "chg": 0.61
+    "chg": -0.95
    },
    {
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": 1.52
+    "chg": -0.92
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": 0.13
+    "chg": -0.64
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": 0.21
+    "chg": -0.76
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": 0.33
+    "chg": -0.33
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": 0.24
+    "chg": -0.4
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": 1.13
+    "chg": -0.89
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": -0.61
+    "chg": -0.02
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": 0.0
+    "chg": -0.22
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -1.02
+    "chg": -0.11
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": 0.22
+    "chg": -0.9
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": 0.87
+    "chg": 0.4
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": 0.09
+    "chg": -0.45
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": 0.89
+    "chg": -0.94
    },
    {
     "s": "POWER",
     "sec": "Utilities",
     "cap": 40,
-    "chg": 0.71
+    "chg": -1.11
    },
    {
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": 0.33
+    "chg": -0.6
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": 0.93
+    "chg": -0.26
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": 0.32
+    "chg": -0.91
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": 0.0
+    "chg": -0.22
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": 0.34
+    "chg": -1.63
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": 1.25
+    "chg": 0.3
    }
   ],
   "tsx": [

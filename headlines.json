@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-29T03:56:37+00:00",
+ "updated": "2026-12-29T12:17:48+00:00",
  "headlines": [
-  "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
+  "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
+  "Democrats push war powers measure after Trump's strikes on Cuba",
+  "White nationalist recruitment posters not welcome in Victoria, says B.C. couple",
   "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-  "3 dead, including father, 1-year-old daughter, after car veers into park in Montreal",
-  "Trump says he will not sign bill that puts tight limits on AI chip exports",
-  "Canadian tourist found dead, 3 Canadians arrested in Mexico",
-  "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-  "Schultz scores hat trick as Canada wins 8-1 over Latvia at world junior hockey championship",
-  "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-  "U.S. strikes on Cuba bring duelling demonstrations in Ottawa",
-  "Serbia's student-led movement declares victory in presidential election",
-  "Parrot lost on Christmas returned safely by Good Samaritan",
-  "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+  "New Hamilton research adds to evidence of 'man flu' \u2014 that males have worse symptoms from viral infections",
+  "Putin admits Russian cruise missile entered Finnish airspace",
+  "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
+  "Pope welcomes Chow Chow puppy Max to Vatican",
   "Crews working to recover 29-metre yacht off Nova Scotia's South Shore",
-  "Funeral held for Hezbollah commander killed in Israeli strike",
-  "She used to do manicures. Now she's building Canada's nuclear future",
-  "Japan executes man who stabbed 19 people to death in a care home"
+  "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+  "\u2018Miraculous\u2019 artifact sheds light on story of early Acadians",
+  "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+  "From Scorsese to Spider-Man: Your 2027 movie master list",
+  "Serbia's student-led movement declares victory in presidential election",
+  "A stolen copy of Copernicus's landmark work recovered after nearly 30 years",
+  "Organisers detained after 21 die at Tiakola concert crush in Cameroon"
  ],
  "indices": [
   {
@@ -83,8 +83,8 @@
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25302.4,
-   "chg": -1.19,
+   "price": 25274.85,
+   "chg": -1.3,
    "closes": [
     26150.55,
     25893.25,
@@ -106,14 +106,14 @@
     25526.0,
     25280.4,
     25390.65,
-    25302.4
+    25274.85
    ],
-   "ytd": -3.23
+   "ytd": -3.33
   }
  ],
  "heatmap": {
-  "updated": "2026-12-29T03:56:14+00:00",
-  "label": "Mon Dec 28, 2026 \u00b7 10:56 pm ET",
+  "updated": "2026-12-29T12:17:26+00:00",
+  "label": "Tue Dec 29, 2026 \u00b7 7:17 am ET",
   "sp": [
    {
     "s": "NVDA",
@@ -361,139 +361,139 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": -0.11
+    "chg": -0.79
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": 0.38
+    "chg": -0.24
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": -0.61
+    "chg": -1.52
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": -0.37
+    "chg": -0.15
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": 0.44
+    "chg": 0.06
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": -0.56
+    "chg": 0.06
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": -0.68
+    "chg": -0.87
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": -1.03
+    "chg": -0.44
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": -0.83
+    "chg": -0.72
    },
    {
     "s": "WIPRO",
     "sec": "Technology",
     "cap": 35,
-    "chg": -0.95
+    "chg": -0.03
    },
    {
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": -0.92
+    "chg": 0.12
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": -0.64
+    "chg": -0.76
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": -0.76
+    "chg": -0.46
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": -0.33
+    "chg": 0.39
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": -0.4
+    "chg": 0.29
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": -0.89
+    "chg": 0.04
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": -0.02
+    "chg": -1.42
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": -0.22
+    "chg": -0.78
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -0.11
+    "chg": -0.33
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -0.9
+    "chg": -0.91
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": 0.4
+    "chg": 0.86
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": -0.45
+    "chg": -0.38
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": -0.94
+    "chg": -0.63
    },
    {
     "s": "POWER",
@@ -505,37 +505,37 @@
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": -0.6
+    "chg": -0.42
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": -0.26
+    "chg": -0.35
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -0.91
+    "chg": -1.13
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -0.22
+    "chg": 1.65
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": -1.63
+    "chg": -3.33
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": 0.3
+    "chg": -0.47
    }
   ],
   "tsx": [

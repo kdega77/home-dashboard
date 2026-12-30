@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-30T01:30:12+00:00",
+ "updated": "2026-12-30T08:33:59+00:00",
  "headlines": [
   "Decades before Trump's strikes on Cuba, another U.S. operation ended in disaster",
-  "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+  "Trump says US talking to Cuba 'on daily basis' after strikes",
   "Adam Grogan, Maple Leaf Foods president and chief operating officer, has died unexpectedly",
-  "Cubans tell of anxiety and fears over what could follow US strikes",
-  "Nurse dies following stabbing at Ottawa mental health centre, police say",
-  "Google says cutting-edge AI code stolen in Christmas hack",
+  "Cuba backlash puts distance between US and European allies",
   "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
-  "Democrats push war powers measure after Trump's strikes on Cuba",
-  "3rd spacewalk's the charm: Astronauts complete cooling pump repairs on ISS, but face tricky re-entry",
-  "Adoption rights campaigner Philomena Lee dies aged 93",
-  "The Wire cast disheartened, frustrated after police called during reunion photo shoot with 4 Black actors",
+  "Cubans tell of anxiety and fears over what could follow US strikes",
+  "Man taken to hospital after electronic charger burns him on Toronto-bound United flight",
+  "Google says cutting-edge AI code stolen in Christmas hack",
+  "Reschny racks up 4 points as Canada wins 7-1 over Norway at world juniors",
+  "Adoption rights campaigner Philomena Lee dies",
+  "Nurse dies following stabbing at Ottawa mental health centre, police say",
   "The end of the world? Why some experts are worried - and others aren't",
-  "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
-  "Four dead after storms in US northeast as West Coast braces for more severe weather",
-  "Mayor of Placentia, N.L., calls for urgent start on new seawall that protects town",
-  "Eleven-year-old becomes Mongolia's top Buddhist leader"
+  "3rd spacewalk's the charm: Astronauts complete cooling pump repairs on ISS, but face tricky re-entry",
+  "Four dead after storms in US northeast as West Coast braces for severe weather",
+  "The Wire cast disheartened, frustrated after police called during reunion photo shoot with 4 Black actors",
+  "AI allegations against award-winning Australian writer prompt magazine to remove stories"
  ],
  "indices": [
   {
@@ -44,7 +44,7 @@
     34952.2,
     35274.8,
     35460.3,
-    35533.16
+    35533.2
    ],
    "ytd": 11.45
   },
@@ -81,8 +81,8 @@
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25274.85,
-   "chg": -1.3,
+   "price": 25082.8,
+   "chg": -4.08,
    "closes": [
     26150.55,
     25893.25,
@@ -103,14 +103,16 @@
     25465.2,
     25526.0,
     25280.4,
-    25390.65
+    25390.65,
+    25274.85,
+    25082.8
    ],
-   "ytd": -3.33
+   "ytd": -4.07
   }
  ],
  "heatmap": {
-  "updated": "2026-12-30T01:29:49+00:00",
-  "label": "Tue Dec 29, 2026 \u00b7 8:29 pm ET",
+  "updated": "2026-12-30T08:33:37+00:00",
+  "label": "Wed Dec 30, 2026 \u00b7 3:33 am ET",
   "sp": [
    {
     "s": "NVDA",
@@ -358,55 +360,55 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": -0.79
+    "chg": -1.83
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": -0.24
+    "chg": -0.63
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": -1.52
+    "chg": -0.82
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": -0.15
+    "chg": 0.28
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": 0.06
+    "chg": -0.43
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": 0.06
+    "chg": -1.02
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": -0.87
+    "chg": 1.28
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": -0.44
+    "chg": -0.25
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": -0.72
+    "chg": 0.69
    },
    {
     "s": "WIPRO",
@@ -418,121 +420,121 @@
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": 0.12
+    "chg": 0.7
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": -0.76
+    "chg": -1.01
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": -0.46
+    "chg": -1.15
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": 0.39
+    "chg": -0.36
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": 0.29
+    "chg": -1.12
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": 0.04
+    "chg": -1.26
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": -1.42
+    "chg": 0.42
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": -0.78
+    "chg": -0.18
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -0.33
+    "chg": -1.87
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -0.91
+    "chg": -0.85
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": 0.86
+    "chg": -0.97
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": -0.38
+    "chg": -2.26
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": -0.63
+    "chg": -1.74
    },
    {
     "s": "POWER",
     "sec": "Utilities",
     "cap": 40,
-    "chg": -1.11
+    "chg": -0.43
    },
    {
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": -0.42
+    "chg": -0.2
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": -0.35
+    "chg": -0.2
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -1.13
+    "chg": -1.06
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": 1.65
+    "chg": 1.46
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": -3.33
+    "chg": -0.66
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": -0.47
+    "chg": 0.2
    }
   ],
   "tsx": [

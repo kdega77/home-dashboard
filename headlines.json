@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-31T03:33:38+00:00",
+ "updated": "2026-12-31T12:05:39+00:00",
  "headlines": [
-  "Nurses sound alarm over safety risks after nurse killed at Ottawa mental health centre",
-  "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-  "Retired Winnipeg couple to be reimbursed after fraudsters took $26K from savings account before Christmas",
-  "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-  "Quebec man suspected of killing ex-partner was wearing ankle monitor",
-  "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-  "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
-  "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-  "'Where are the parents?': Doug Ford points fingers after Boxing Day fights at Toronto-area mall",
-  "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-  "Canadian found dead in Mexico remembered as intelligent, exuberant, with a passion for soccer",
-  "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-  "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
-  "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-  "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
-  "Bishop says more than 30 Christians beheaded in Mozambique"
+  "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+  "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+  "Loved ones mourn nurse killed in stabbing at Ottawa mental health centre",
+  "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+  "'Do not threaten us': Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+  "Trump signs legislation to ban Chinese cars from US market",
+  "Canadian stocks are beating Wall Street \u2014 until you factor in the weaker loonie",
+  "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+  "Content creators are shaping the Canadian political conversation. Are guardrails needed?",
+  "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+  "Butcher workshops aim to revive a disappearing skill",
+  "Tour bus crashes in Turkey, killing 23 and injuring 25",
+  "At least 28 people killed, dozens feared dead after avalanche in Himalayan village in Kashmir",
+  "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+  "Some of our most-read original stories of 2026",
+  "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
  ],
  "indices": [
   {
@@ -45,7 +45,7 @@
     35274.8,
     35460.3,
     35533.2,
-    35318.87
+    35318.9
    ],
    "ytd": 10.78
   },
@@ -83,8 +83,8 @@
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25078.65,
-   "chg": -4.1,
+   "price": 25309.9,
+   "chg": -3.21,
    "closes": [
     26150.55,
     25893.25,
@@ -107,14 +107,15 @@
     25280.4,
     25390.65,
     25274.85,
-    25078.65
+    25078.65,
+    25309.9
    ],
-   "ytd": -4.08
+   "ytd": -3.2
   }
  ],
  "heatmap": {
-  "updated": "2026-12-31T03:33:10+00:00",
-  "label": "Wed Dec 30, 2026 \u00b7 10:33 pm ET",
+  "updated": "2026-12-31T12:05:11+00:00",
+  "label": "Thu Dec 31, 2026 \u00b7 7:05 am ET",
   "sp": [
    {
     "s": "NVDA",
@@ -362,181 +363,181 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": -2.23
+    "chg": 1.94
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": -1.83
+    "chg": 0.73
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": -1.23
+    "chg": 1.05
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": -1.88
+    "chg": 3.04
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": 0.04
+    "chg": 0.44
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": 2.3
+    "chg": -1.01
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": -1.55
+    "chg": 3.56
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": -0.05
+    "chg": -0.15
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": -0.21
+    "chg": 2.68
    },
    {
     "s": "WIPRO",
     "sec": "Technology",
     "cap": 35,
-    "chg": 2.6
+    "chg": -1.43
    },
    {
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": 0.12
+    "chg": 1.29
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": -0.02
+    "chg": 0.84
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": 1.64
+    "chg": -1.01
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": 0.15
+    "chg": 0.26
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": -1.66
+    "chg": 1.09
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": -2.15
+    "chg": 0.87
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": -1.24
+    "chg": 0.59
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": 0.01
+    "chg": 0.3
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": 0.02
+    "chg": -0.35
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": 2.39
+    "chg": -3.38
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": 1.79
+    "chg": -3.18
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": -1.82
+    "chg": 1.12
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": -1.48
+    "chg": 1.18
    },
    {
     "s": "POWER",
     "sec": "Utilities",
     "cap": 40,
-    "chg": 2.62
+    "chg": -0.29
    },
    {
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": 0.49
+    "chg": -1.55
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": 0.09
+    "chg": -0.49
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": -1.23
+    "chg": 1.29
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": 1.39
+    "chg": 2.07
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": 0.3
+    "chg": 1.27
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": -0.45
+    "chg": 1.47
    }
   ],
   "tsx": [

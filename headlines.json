@@ -1,22 +1,22 @@
 {
- "updated": "2027-01-01T01:34:39+00:00",
+ "updated": "2027-01-01T09:35:56+00:00",
  "headlines": [
+  "New year, new tax measures: What to expect in 2027",
+  "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+  "Why Trump can't use the Venezuela model for regime change in Cuba",
+  "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
   "White House plans tariff hike on Canadian automobiles, parts to 35%",
   "Trump raises US auto tariffs on Canada in trade war escalation",
-  "Celebrate New Year's Eve with CBC | Cross-Canada Countdown Live!",
+  "New Year's resolutions: What to do if you fail to achieve your 2027 goals",
   "'The toughest year for Cubans' - BBC reports from Havana",
+  "There\u2019s growing anger after a year of climate setbacks. That could be a good thing for 2027",
+  "Tornado hits LA as powerful storm upends California New Year celebrations",
+  "Teens handed $115 fines after climbing cables of Vancouver's Lions Gate Bridge",
+  "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
   "What the U.S. Protect College Sports Act means for Canadian athletes",
   "Trump says US working to get stranded Americans out of Cuba",
-  "Neil Young teases new tour for smaller Canadian towns and cities",
-  "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-  "World welcomes 2027 with fireworks and celebration",
-  "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-  "Heavily redacted reports leave activities, results of Manitoba's U.S. trade office unclear",
-  "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-  "Canadian stocks are beating Wall Street \u2014 until you factor in the weaker loonie",
-  "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-  "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
-  "Actor sues over Grand Theft Auto 6 character's resemblance to him"
+  "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
+  "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
  ],
  "indices": [
   {
@@ -46,7 +46,7 @@
     35460.3,
     35533.2,
     35318.9,
-    35173.12
+    35173.1
    ],
    "ytd": 10.32
   },
@@ -84,10 +84,9 @@
   {
    "sym": "NIFTY",
    "ccy": "INR",
-   "price": 25309.9,
-   "chg": -3.21,
+   "price": 25291.5,
+   "chg": -2.32,
    "closes": [
-    26150.55,
     25893.25,
     25670.0,
     25648.5,
@@ -108,14 +107,16 @@
     25280.4,
     25390.65,
     25274.85,
-    25078.65
+    25078.65,
+    25309.9,
+    25291.5
    ],
-   "ytd": -3.2
+   "ytd": 0.0
   }
  ],
  "heatmap": {
-  "updated": "2027-01-01T01:34:15+00:00",
-  "label": "Thu Dec 31, 2026 \u00b7 8:34 pm ET",
+  "updated": "2027-01-01T09:35:30+00:00",
+  "label": "Fri Jan 1, 2027 \u00b7 4:35 am ET",
   "sp": [
    {
     "s": "NVDA",
@@ -363,181 +364,181 @@
     "s": "HDFC",
     "sec": "Financials",
     "cap": 190,
-    "chg": 1.94
+    "chg": -0.5
    },
    {
     "s": "ICICI",
     "sec": "Financials",
     "cap": 130,
-    "chg": 0.73
+    "chg": 0.44
    },
    {
     "s": "SBI",
     "sec": "Financials",
     "cap": 95,
-    "chg": 1.05
+    "chg": -1.36
    },
    {
     "s": "KOTAK",
     "sec": "Financials",
     "cap": 55,
-    "chg": 3.04
+    "chg": -0.73
    },
    {
     "s": "AXIS",
     "sec": "Financials",
     "cap": 55,
-    "chg": 0.44
+    "chg": 1.41
    },
    {
     "s": "BAJAJ",
     "sec": "Financials",
     "cap": 65,
-    "chg": -1.01
+    "chg": 0.05
    },
    {
     "s": "TCS",
     "sec": "Technology",
     "cap": 170,
-    "chg": 3.56
+    "chg": -0.67
    },
    {
     "s": "INFY",
     "sec": "Technology",
     "cap": 85,
-    "chg": -0.15
+    "chg": -0.98
    },
    {
     "s": "HCL",
     "sec": "Technology",
     "cap": 60,
-    "chg": 2.68
+    "chg": -0.96
    },
    {
     "s": "WIPRO",
     "sec": "Technology",
     "cap": 35,
-    "chg": -1.43
+    "chg": -0.67
    },
    {
     "s": "TECHM",
     "sec": "Technology",
     "cap": 25,
-    "chg": 1.29
+    "chg": -0.78
    },
    {
     "s": "RELIANCE",
     "sec": "Energy",
     "cap": 240,
-    "chg": 0.84
+    "chg": -0.48
    },
    {
     "s": "ONGC",
     "sec": "Energy",
     "cap": 45,
-    "chg": -1.01
+    "chg": 0.08
    },
    {
     "s": "BHARTI",
     "sec": "Telecom",
     "cap": 140,
-    "chg": 0.26
+    "chg": 0.44
    },
    {
     "s": "ITC",
     "sec": "Consumer",
     "cap": 70,
-    "chg": 1.09
+    "chg": 0.64
    },
    {
     "s": "HUL",
     "sec": "Consumer",
     "cap": 60,
-    "chg": 0.87
+    "chg": 0.69
    },
    {
     "s": "MARUTI",
     "sec": "Consumer",
     "cap": 55,
-    "chg": 0.59
+    "chg": 1.3
    },
    {
     "s": "LT",
     "sec": "Industrials",
     "cap": 75,
-    "chg": 0.3
+    "chg": 0.24
    },
    {
     "s": "ADANI",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -0.35
+    "chg": -0.29
    },
    {
     "s": "ULTRA",
     "sec": "Industrials",
     "cap": 35,
-    "chg": -3.38
+    "chg": -0.65
    },
    {
     "s": "SUN",
     "sec": "Pharma",
     "cap": 50,
-    "chg": -3.18
+    "chg": 0.44
    },
    {
     "s": "TATASTEEL",
     "sec": "Materials",
     "cap": 35,
-    "chg": 1.12
+    "chg": -0.89
    },
    {
     "s": "NTPC",
     "sec": "Utilities",
     "cap": 45,
-    "chg": 1.18
+    "chg": 0.11
    },
    {
     "s": "POWER",
     "sec": "Utilities",
     "cap": 40,
-    "chg": -0.29
+    "chg": 0.02
    },
    {
     "s": "TITAN",
     "sec": "Consumer",
     "cap": 35,
-    "chg": -1.55
+    "chg": 0.6
    },
    {
     "s": "NESTLE",
     "sec": "Consumer",
     "cap": 30,
-    "chg": -0.49
+    "chg": 1.78
    },
    {
     "s": "ASIAN",
     "sec": "Consumer",
     "cap": 25,
-    "chg": 1.29
+    "chg": 0.07
    },
    {
     "s": "TRENT",
     "sec": "Consumer",
     "cap": 25,
-    "chg": 2.07
+    "chg": 0.95
    },
    {
     "s": "BEL",
     "sec": "Industrials",
     "cap": 40,
-    "chg": 1.27
+    "chg": -0.43
    },
    {
     "s": "EICHER",
     "sec": "Consumer",
     "cap": 20,
-    "chg": 1.47
+    "chg": 4.45
    }
   ],
   "tsx": [

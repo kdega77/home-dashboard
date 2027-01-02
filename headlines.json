@@ -1,21 +1,21 @@
 {
- "updated": "2027-01-02T00:00:12+00:00",
+ "updated": "2027-01-02T05:55:02+00:00",
  "headlines": [
-  "U.S., Israel announce fresh wave of attacks on Iran",
+  "Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran",
   "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-  "Counting on Democrats to save Canada from Trump's tariffs? One trade lawyer calls it 'pure fantasy'",
-  "Inside Havana shipyard targeted by US strikes",
-  "Baby zebra on the loose near Hamilton has been found, police say",
-  "Cuba says drones targeted in US strikes were for 'defensive' use",
   "New year, new tax measures: What to expect in 2027",
+  "Inside Havana shipyard targeted by US strikes",
+  "Manitoba woman crosses 1 million kilometre milestone in 20-year-old car",
+  "Cuba says drones targeted in US strikes were for 'defensive' use",
+  "Counting on Democrats to save Canada from Trump's tariffs? One trade lawyer calls it 'pure fantasy'",
   "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-  "Kiefer Sutherland charged with 3 misdemeanours in assault case involving ride-share driver",
+  "Thousands of registered swimmers break English Bay Polar Bear Swim record set in 2025",
   "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-  "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend",
+  "Baby zebra on the loose near Hamilton has been found, police say",
   "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-  "What London teens think of the U.K.'s ban on tobacco sales to those born after 2008",
+  "Kiefer Sutherland charged with 3 misdemeanours in assault case involving ride-share driver",
   "In pictures: World rings in new year with spectacular celebrations",
-  "Manitoba family gets purrfect Christmas present as cat missing for nearly 3 years returns home for holidays",
+  "Condition of 1 of 2 orcas trapped near Prince Rupert, B.C., dips below critical recovery threshold: non-profit",
   "Truck explosion in New York City injures eight people"
  ],
  "indices": [
@@ -108,14 +108,15 @@
     25390.65,
     25274.85,
     25078.65,
-    25309.9
+    25309.9,
+    25275.5
    ],
    "ytd": 0.0
   }
  ],
  "heatmap": {
-  "updated": "2027-01-01T23:59:50+00:00",
-  "label": "Fri Jan 1, 2027 \u00b7 6:59 pm ET",
+  "updated": "2027-01-02T05:54:40+00:00",
+  "label": "Sat Jan 2, 2027 \u00b7 12:54 am ET",
   "sp": [
    {
     "s": "NVDA",
